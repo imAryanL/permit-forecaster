@@ -1,3 +1,4 @@
+-- Creates clean_permits: the permits table with bad rows removed and rare permit types grouped as OTHER.
 CREATE VIEW clean_permits AS
 SELECT
     id,

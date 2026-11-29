@@ -1,3 +1,5 @@
+// This file has the settings for ESLint, which checks the code for mistakes.
+
 import { defineConfig, globalIgnores } from "eslint/config";
 import nextVitals from "eslint-config-next/core-web-vitals";
 import nextTs from "eslint-config-next/typescript";

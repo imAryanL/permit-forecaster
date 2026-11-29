@@ -1,3 +1,5 @@
+// This file has the settings for Next.js.
+
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {

@@ -1,3 +1,4 @@
+-- Creates the permits table, where every city's permits are saved.
 CREATE TABLE permits (
     id  BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     city  TEXT NOT NULL,

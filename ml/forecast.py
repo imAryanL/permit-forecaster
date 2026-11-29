@@ -25,7 +25,8 @@ def build_clues(city, permit_type, work_category, cost, description):
         common_description = "OTHER"
     else:
         common_description = description.strip().upper()
-        if common_description not in top_60_lists[city]:
+        # Orlando has no descriptions, so it has no list
+        if common_description not in top_60_lists.get(city, []):
             common_description = "OTHER"
     # same as training: a type or category this city rarely uses becomes OTHER,
     # but a missing work category stays missing

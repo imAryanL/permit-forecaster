@@ -1,8 +1,12 @@
 # Model: learns to forecast permit waits from older permits.
 # It's tested on the same newer permits as baseline.py, and it has to
 # beat the baseline's scores to be worth using.
+#
+# python ml/train.py         grades the model on the newer permits (saves nothing)
+# python ml/train.py --live  learns from every permit and saves it for the website
 
 import os
+import sys
 
 import joblib
 import pandas as pd
@@ -34,8 +38,13 @@ permits = pd.DataFrame(rows, columns=columns)
 permits["issued_date"] = pd.to_datetime(permits["issued_date"])
 permits["applied_date"] = pd.to_datetime(permits["applied_date"])
 
-# split date: learn from permits issued before it, test on the ones after
-cutoff = pd.Timestamp("2026-08-01")
+# split date: learn from permits issued before it, test on the ones after.
+# The live model has nothing to test, so it learns from all of them.
+live = "--live" in sys.argv
+if live:
+    cutoff = permits["issued_date"].max() + pd.Timedelta(days=1)
+else:
+    cutoff = pd.Timestamp("2026-08-01")
 is_train = permits["issued_date"] < cutoff
 
 # ---- clues, all known on the day someone applies ----
@@ -99,16 +108,28 @@ for column in ["city", "permit_type", "work_category", "common_description"]:
     permits[column] = permits[column].astype("category")
 
 # same split as the baseline, so the scores compare fairly
-train = permits[permits["issued_date"] < cutoff]
+train = permits[permits["issued_date"] < cutoff].copy()
 test = permits[permits["issued_date"] >= cutoff]
 
+# practice for skipped questions: hide some descriptions and costs, so the
+# model learns what to guess when someone on the website leaves them out
+hide_description = train.sample(frac=0.15, random_state=1).index
+train.loc[hide_description, "description_words"] = None
+train.loc[hide_description, "common_description"] = "OTHER"
+hide_cost = train.sample(frac=0.15, random_state=2).index
+train.loc[hide_cost, "cost"] = None
+
+# newer permits count more, because offices change over time:
+# a permit from 180 days ago counts half as much as one from today
+age = (cutoff - train["issued_date"]).dt.days
+weight = 0.5 ** (age / 180)
+
 # save the lists /forecast needs to build the same clues for a new permit
-os.makedirs("models", exist_ok=True)
-joblib.dump(top_60_lists, "models/top_60_descriptions.joblib")
-joblib.dump(permit_type_lists, "models/permit_types.joblib")
-joblib.dump(work_category_lists, "models/work_categories.joblib")
-print(permit_type_lists["miami"])
-print(work_category_lists["miami"])
+if live:
+    os.makedirs("models", exist_ok=True)
+    joblib.dump(top_60_lists, "models/top_60_descriptions.joblib")
+    joblib.dump(permit_type_lists, "models/permit_types.joblib")
+    joblib.dump(work_category_lists, "models/work_categories.joblib")
 
 # the columns the model learns from, all known on the day someone applies
 features = ["city", "permit_type", "work_category", "cost", "description_words", "common_description"]
@@ -116,8 +137,13 @@ features = ["city", "permit_type", "work_category", "cost", "description_words",
 # train one model per percentile, then grade each on the newer permits
 for percentile in [0.5, 0.8, 0.9]:
     model = HistGradientBoostingRegressor(loss="quantile", quantile=percentile, random_state=0)
-    model.fit(train[features], train["wait_days"])
-    joblib.dump(model, f"models/model_{int(percentile * 100)}.joblib")
+    model.fit(train[features], train["wait_days"], sample_weight=weight)
+
+    # the live model is saved, not graded
+    if live:
+        joblib.dump(model, f"models/model_{int(percentile * 100)}.joblib")
+        continue
+
     predictions = model.predict(test[features])
 
     # put each permit's guess next to its real wait
