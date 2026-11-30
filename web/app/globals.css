@@ -23,6 +23,11 @@
   --animate-thud: thud 0.25s 0.7s;
 }
 
+/* the "How it works" link glides down the page */
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background: #e6e7e8;
   color: #1d2023;
@@ -61,5 +66,9 @@ body {
     animation-duration: 0.01s !important;
     animation-delay: 0s !important;
     transition: none !important;
+  }
+
+  html {
+    scroll-behavior: auto;
   }
 }

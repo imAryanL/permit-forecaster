@@ -1,4 +1,4 @@
-// This file has the question types: pick a choice, cost, description, and date.
+// This file has the question types: pick a choice, cost, and date.
 
 "use client";
 
@@ -114,29 +114,6 @@ export function CostQuestion({ saved, disabled, onAnswer }: InputProps) {
         />
       </label>
       <Buttons disabled={disabled || !valid} skipDisabled={disabled} onSkip={() => onAnswer("")} skipText="I don't know yet" />
-    </form>
-  );
-}
-
-export function DescriptionQuestion({ saved, disabled, onAnswer }: InputProps) {
-  const [text, setText] = useState(saved);
-
-  return (
-    <form
-      onSubmit={(e) => {
-        e.preventDefault();
-        onAnswer(text.trim());
-      }}
-    >
-      <textarea
-        rows={3}
-        value={text}
-        onChange={(e) => setText(e.target.value)}
-        placeholder="Remodel the kitchen and replace four windows"
-        aria-label="Describe the job"
-        className={textBox}
-      />
-      <Buttons disabled={disabled || text.trim() === ""} skipDisabled={disabled} onSkip={() => onAnswer("")} skipText="Skip" />
     </form>
   );
 }

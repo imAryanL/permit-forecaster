@@ -7,10 +7,14 @@ import { Answers, Days } from "@/lib/types";
 export default function Permit({
   answers,
   days,
+  applyDone,
+  hasDetails,
   hasDescription,
 }: {
   answers: Answers;
   days: Days | null;
+  applyDone: boolean;
+  hasDetails: boolean;
   hasDescription: boolean;
 }) {
   // a wide box takes the whole row, the others share a row
@@ -19,18 +23,21 @@ export default function Permit({
     { name: "Job cost", value: money(answers.cost), wide: false },
     { name: "Kind of work", value: cleanLabel(answers.permitType), wide: true },
     { name: "Details", value: cleanLabel(answers.category), wide: true },
-    { name: "Description", value: descriptionLabel(answers.description, answers.city), wide: true },
-    { name: "Applying", value: answers.applyDate && formatDate(toDate(answers.applyDate)), wide: false },
+    { name: "Description", value: descriptionLabel(answers.description), wide: true },
+    // an empty date means today, so only fill it in once that question is done
+    { name: "Applying", value: applyDone ? formatDate(toDate(answers.applyDate)) : "", wide: false },
     { name: "Needed by", value: answers.deadline && formatDate(toDate(answers.deadline)), wide: false },
   ];
 
-  // some permits never ask for a description, so leave its box out
-  const boxes = allBoxes.filter((box) => box.name !== "Description" || hasDescription);
+  // some permits never ask for details or a description, so leave those boxes out
+  const boxes = allBoxes.filter(
+    (box) => (box.name !== "Details" || hasDetails) && (box.name !== "Description" || hasDescription),
+  );
 
   return (
     <div className="rotate-1">
       <div className={`bg-white p-6 shadow-xl sm:p-8 ${days ? "animate-thud" : ""}`}>
-        <div className="flex items-baseline justify-between gap-4">
+        <div className="flex flex-wrap items-baseline justify-between gap-x-4">
           <p className="font-heading text-3xl font-bold whitespace-nowrap sm:text-4xl">Building permit</p>
           <p className="text-sm whitespace-nowrap text-muted sm:text-base">Estimate only</p>
         </div>
@@ -41,7 +48,7 @@ export default function Permit({
             <div key={box.name} className={`min-h-16 min-w-0 bg-white px-2.5 py-1 ${box.wide ? "col-span-2" : ""}`}>
               <dt className="text-sm text-muted">{box.name}</dt>
               {/* a new key restarts the writing animation */}
-              <dd key={box.value} className="line-clamp-2 animate-write font-typed text-lg leading-tight font-bold break-words">
+              <dd key={box.value} className="line-clamp-2 animate-write font-typed text-base leading-tight font-bold break-words sm:text-lg">
                 {box.value}
               </dd>
             </div>

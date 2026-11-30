@@ -1,6 +1,6 @@
 # Results
 
-Every number in this project in one place: the data, the cleaning, the split, the baseline, the model, and how they compare. Numbers were rerun on 2026-11-25. The reasons behind each choice are in [DECISIONS.md](DECISIONS.md).
+Every number in this project in one place: the data, the cleaning, the split, the baseline, the model, and how they compare. Numbers were rerun on 2026-11-29. The reasons behind each choice are in [DECISIONS.md](DECISIONS.md).
 
 ## The short version
 
@@ -8,7 +8,7 @@ Every number in this project in one place: the data, the cleaning, the split, th
 2. For each permit I know how many days it took from applying to getting approved. That's what the model learns to predict.
 3. I hid the newest permits (August to October 2026) and made the model forecast them, like a final exam it never studied for.
 4. I compared it to a simple guess (the **baseline**): "a permit takes about as long as the same kind of permit did last spring."
-5. The model beat the simple guess by **18%** on the typical case and **24 to 27%** on the slow cases.
+5. The model beat the simple guess by **19%** on the typical case and **25 to 27%** on the slow cases.
 6. It wins biggest in **Miami and Austin**, the two slowest cities, where planning around the wait matters most.
 
 ## Words used here
@@ -33,10 +33,10 @@ Every number in this project in one place: the data, the cleaning, the split, th
 | Train / test | 616,018 issued before 2026-08-01 / 38,556 issued 2026-08-01 to 2026-10-26 |
 | Model | `HistGradientBoostingRegressor`, one model each for the 50th, 80th and 90th percentile |
 | Clues | city, permit type, work category, cost, description word count, common description |
-| Score (pinball loss, lower is better) | **26.14 / 27.97 / 22.15** vs baseline 31.99 / 37.02 / 30.21 |
-| Better than the baseline | **18% / 24% / 27%** at the 50th / 80th / 90th |
-| Typical forecast off by | 52.3 days on average, vs 64.0 for the baseline |
-| Coverage (should be about 50 / 80 / 90%) | 49.5% / 80.0% / 91.0% |
+| Score (pinball loss, lower is better) | **25.94 / 27.69 / 21.94** vs baseline 31.99 / 37.02 / 30.21 |
+| Better than the baseline | **19% / 25% / 27%** at the 50th / 80th / 90th |
+| Typical forecast off by | 51.9 days on average, vs 64.0 for the baseline |
+| Coverage (should be about 50 / 80 / 90%) | 48.5% / 79.1% / 89.7% |
 
 ## 1. The data
 
@@ -127,7 +127,7 @@ Off by 64.0 days on average at the 50th.
 
 ## 7. How the model got better
 
-Overall pinball loss at each step. Every kept clue improved all 3 percentiles with coverage on target.
+Overall pinball loss at each step. Every kept clue improved all 3 percentiles with coverage on target. The model rows before the last one were measured before the rows had a fixed order (see section 9), so they can be off by up to about 0.1.
 
 **In plain English:** each row is one new clue I gave the model. Work category was the biggest single jump. The scores keep going down, and down is good.
 
@@ -138,14 +138,15 @@ Overall pinball loss at each step. Every kept clue improved all 3 percentiles wi
 | + work category | 27.52 | 29.95 | 23.89 | 14% / 19% / 21% better |
 | + description word count | 26.68 | 28.79 | 22.86 | 17% / 22% / 24% better |
 | + common description (top 60 per city) | 26.16 | 27.90 | 22.02 | 18% / 25% / 27% better |
-| Leak fix (lists built from training permits only) | **26.14** | **27.97** | **22.15** | **18% / 24% / 27% better** |
+| Leak fix (lists built from training permits only) | 26.14 | 27.97 | 22.15 | 18% / 24% / 27% better |
+| Hide some answers + newer permits count more | **25.94** | **27.69** | **21.94** | **19% / 25% / 27% better** |
 
 ```mermaid
 xychart-beta
     title "Pinball loss at the 50th percentile (lower is better)"
-    x-axis ["Baseline", "3 clues", "+ work category", "+ word count", "+ common description", "Leak fix"]
+    x-axis ["Baseline", "3 clues", "+ work category", "+ word count", "+ common description", "Leak fix", "Hide + newer"]
     y-axis "Pinball loss" 0 --> 35
-    bar [31.99, 30.56, 27.52, 26.68, 26.16, 26.14]
+    bar [31.99, 30.56, 27.52, 26.68, 26.16, 26.14, 25.94]
 ```
 
 ### Clues tried and dropped
@@ -166,12 +167,12 @@ Applied year was never tried: the split is on issued date, so the year would tea
 
 | City | 50th | 80th | 90th |
 |---|---|---|---|
-| Miami | 44.97 vs 57.77 (**22% better**) | 44.13 vs 63.16 (**30%**) | 32.75 vs 48.78 (**33%**) |
-| Austin | 34.09 vs 42.63 (**20%**) | 37.57 vs 51.08 (**26%**) | 30.11 vs 42.20 (**29%**) |
-| Orlando | 10.93 vs 11.98 (9%) | 12.33 vs 15.17 (19%) | 10.69 vs 13.77 (22%) |
-| Chicago | 11.14 vs 12.14 (8%) | 11.60 vs 12.70 (9%) | 9.18 vs 10.24 (10%) |
-| San Francisco | 16.40 vs 16.76 (2%) | 21.00 vs 20.97 (tie) | 18.18 vs 18.69 (3%) |
-| **All cities** | **26.14 vs 31.99 (18%)** | **27.97 vs 37.02 (24%)** | **22.15 vs 30.21 (27%)** |
+| Miami | 45.38 vs 57.77 (**21% better**) | 45.11 vs 63.16 (**29%**) | 33.38 vs 48.78 (**32%**) |
+| Austin | 33.84 vs 42.63 (**21%**) | 36.89 vs 51.08 (**28%**) | 29.24 vs 42.20 (**31%**) |
+| Orlando | 10.28 vs 11.98 (14%) | 12.17 vs 15.17 (20%) | 10.80 vs 13.77 (22%) |
+| Chicago | 10.89 vs 12.14 (10%) | 11.17 vs 12.70 (12%) | 9.21 vs 10.24 (10%) |
+| San Francisco | 16.09 vs 16.76 (4%) | 19.99 vs 20.97 (5%) | 17.88 vs 18.69 (4%) |
+| **All cities** | **25.94 vs 31.99 (19%)** | **27.69 vs 37.02 (25%)** | **21.94 vs 30.21 (27%)** |
 
 ```mermaid
 xychart-beta
@@ -179,23 +180,23 @@ xychart-beta
     x-axis ["Miami", "Austin", "San Francisco", "Orlando", "Chicago"]
     y-axis "Pinball loss" 0 --> 50
     bar [48.78, 42.20, 18.69, 13.77, 10.24]
-    bar [32.75, 30.11, 18.18, 10.69, 9.18]
+    bar [33.38, 29.24, 17.88, 10.80, 9.21]
 ```
 
-The model wins most in the two slowest cities, Miami and Austin, and on the slow-case (80th and 90th) forecasts. San Francisco is close to a tie: over half its permits are same-day and the permit type already says which ones, so the baseline is already good there.
+The model wins most in the two slowest cities, Miami and Austin, and on the slow-case (80th and 90th) forecasts. San Francisco gains the least (4 to 5%): over half its permits are same-day and the permit type already says which ones, so the baseline is already good there.
 
 ### Coverage (target 50 / 80 / 90%)
 
 | City | Model 50th | Model 80th | Model 90th | Baseline 50th | Baseline 80th | Baseline 90th |
 |---|---|---|---|---|---|---|
-| Austin | 50.4% | 82.8% | 93.2% | 52.4% | 80.1% | 91.7% |
-| Chicago | 45.5% | 77.3% | 89.4% | 51.8% | 79.1% | 88.3% |
-| Miami | 56.2% | 81.7% | 90.9% | 49.7% | 80.1% | 89.2% |
-| Orlando | 46.7% | 76.6% | 89.1% | 54.0% | 80.8% | 89.0% |
-| San Francisco | 46.6% | 77.6% | 89.4% | 47.3% | 75.1% | 87.5% |
-| **All cities** | **49.5%** | **80.0%** | **91.0%** | **51.5%** | **79.5%** | **89.7%** |
+| Austin | 47.9% | 80.5% | 90.8% | 52.4% | 80.1% | 91.7% |
+| Chicago | 48.5% | 78.7% | 88.6% | 51.8% | 79.1% | 88.3% |
+| Miami | 53.7% | 80.2% | 89.7% | 49.7% | 80.1% | 89.2% |
+| Orlando | 45.4% | 76.5% | 89.1% | 54.0% | 80.8% | 89.0% |
+| San Francisco | 45.3% | 77.0% | 88.6% | 47.3% | 75.1% | 87.5% |
+| **All cities** | **48.5%** | **79.1%** | **89.7%** | **51.5%** | **79.5%** | **89.7%** |
 
-Overall coverage is on target. By city, Chicago and Orlando run a little low at the 80th (about 77%), so their slow-case forecasts are slightly optimistic.
+Overall coverage is close to target, slightly low at all 3. By city, Orlando and San Francisco run lowest at the 80th (about 77%), so their slow-case forecasts are slightly optimistic.
 
 **In plain English:** when the model says "9 out of 10 permits like yours finish within X days," that's true about 9 out of 10 times. It isn't just a better score on paper; the promise holds.
 
@@ -217,13 +218,58 @@ Every city improved on the practice test too, and coverage stayed on target (52.
 
 **Spot check through the API.** 20 random real permits issued after 8/1 (Miami, Orlando, Chicago) sent through `/forecast`: 19 of 20 came in under the 90th, 18 of 20 under the 80th, 12 of 20 under the 50th. The one miss was a complex 3-story demolition in Chicago (actual 76 days, 90th forecast 73), which the model can't tell apart from a simple demolition.
 
-## 10. Known limits
+**Final model on the practice test (2026-11-29).** Trained on permits issued before 2026-05-01 and graded on May to July 2026. "Before" is the same 6 clues without hiding answers or weighting newer permits.
 
-- Common descriptions only help where people type the same words. The top 60 per city cover 58% of Miami permits but only 17% of Austin, 13% of San Francisco and 6% of Chicago ("REROOF", "RE-ROOFING" and "REROOFING" count as different). This is what the LLM description step is meant to fix.
+| Percentile | Baseline | Before | Final model | Final vs baseline |
+|---|---|---|---|---|
+| 50th | 32.94 | 26.64 | 26.43 | 20% better |
+| 80th | 38.88 | 28.78 | 28.15 | 28% better |
+| 90th | 31.91 | 22.66 | 22.23 | 30% better |
+
+Coverage was 50.8%, 80.4% and 90.4%.
+
+**Same numbers every run (2026-11-29).** The SQL in `train.py` had no row order, so Postgres could return the permits in a different order and the scores moved by up to about 0.1 (25.94 / 27.61 / 21.93 in one run, 25.90 / 27.62 / 21.90 in another). With `ORDER BY id`, four runs gave the same 25.94 / 27.69 / 21.94.
+
+**Automated tests.** 17 tests check the forecast rules and the API (never negative, slower dates never earlier, bad inputs rejected). They use pretend models so they can run without the database. They check the code's rules, not the model's accuracy.
+
+## 10. Website answers vs city records
+
+The scores above use each city's full records. People on the website skip questions and use their own words, so those cases are measured separately here, on the Aug to Oct test.
+
+**Skipped answers.** Hiding 15% of descriptions and 15% of costs in training teaches the model what to guess when an answer is missing. "Before" is the model without hiding or weighting. All cities together, 50th / 80th / 90th:
+
+| Answers given | Before | Final model |
+|---|---|---|
+| Everything | 26.13 / 27.98 / 22.12 | 25.94 / 27.69 / 21.94 |
+| Cost skipped | 29.92 / 32.08 / 24.87 | 26.66 / 28.78 / 22.74 |
+| Description skipped | 29.60 / 31.64 / 25.01 | 27.82 / 30.23 / 24.11 |
+
+Miami gains the most: at the 50th, cost skipped went from 61.70 to 46.94 and description skipped from 61.76 to 54.47. The price is a slightly worse Miami score when everything is answered (44.90 to 45.38).
+
+**Typed descriptions.** I simulated a user typing a short description that matches nothing on the city's list (4 to 10 words). Pinball at the 50th, then coverage at the 80th (target about 80%):
+
+| City | City's own text | Typed, 4 to 10 words | Question skipped |
+|---|---|---|---|
+| Chicago | 10.89, 79% | 11.21, **72%** | 11.17, 78% |
+| San Francisco | 16.09, 77% | 16.22, **71%** | 16.23, 76% |
+| Austin | 33.84, 81% | 34.26, 83% | 34.23, 80% |
+
+In Chicago and San Francisco the typed text made the slow-case forecasts too optimistic. City descriptions there are long (Chicago's median is 22 words), so a short one looks like a small job. Skipping the question scores about the same and keeps coverage close to normal, so the website only asks in Miami, where people pick from a list. The practice test showed the same thing (80th coverage when typed: 74% in both cities; when skipped: 79% in Chicago and 78% in San Francisco).
+
+**In plain English:** asking people to describe the job in their own words made the forecasts in those two cities less trustworthy, and it didn't help Austin, so I stopped asking.
+
+## 11. Known limits
+
+- Common descriptions only help where people type the same words. The top 60 cover 58% of Miami permits but only 17% of Austin, 13% of San Francisco and 6% of Chicago over all years. In the Aug to Oct test it's 57%, 12%, 0.3% and 3%. San Francisco fell from about 11% in early 2026 to under 1% because most roofing permits drop out of the data in July 2026 (about 370 a month before, 127 in July, 73 in September). I don't know yet if the city moved them to another system. An LLM step that reads descriptions is untested.
+- The typed-description test is simulated. No real users were tested.
+- Miami is less sure when someone's job isn't on the list: 54.47 instead of 45.38 at the 50th.
+- Some kinds of permit are rare. San Francisco "new building (not wood frame)" with no category has 56 past permits, so its range is very wide. The website shows a note when there are fewer than 100.
+- Chicago demolition forecasts come out low (about 42 days typical for a $15,000 to $50,000 job, against a real median of 62 since August).
 - Only 10% of Austin permits have a cost, so Austin forecasts lean on permit type and work category.
 - Orlando has no descriptions, and its same-day permits are spread across broad types, so Orlando forecasts are less sure.
 - The "permit types under 50 become OTHER" rule in the SQL view still counts all months, including the test months. It touches 50 rows.
-- The split date is fixed at 2026-08-01 so scores stay comparable while testing ideas. The live model should later be retrained on all permits, with the date moving forward over time.
+- The split date is fixed at 2026-08-01 so scores stay comparable. The website uses a model trained on every permit through 2026-10-26 (`train.py --live`), which can't be graded until newer permits come in. It was saved before the row order fix, and it has to be retrained as time passes.
+- The spot check in section 9 was run on an earlier model (2026-11-18).
 
 ## How to reproduce
 
@@ -232,4 +278,9 @@ Every city improved on the practice test too, and coverage stayed on target (52.
 .venv\Scripts\python ml\train.py
 ```
 
-Both need the `permits` database with the `clean_permits` view (`sql/migrations/`). `train.py` also saves the 3 models and the lists `/forecast` uses to `models/`.
+Both need the `permits` database with the `clean_permits` view (`sql/migrations/`). `train.py` only grades the model. To save what the website uses, run these two in this order:
+
+```
+.venv\Scripts\python ml\train.py --live
+.venv\Scripts\python ml\choices.py
+```

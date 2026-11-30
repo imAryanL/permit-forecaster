@@ -28,10 +28,10 @@ export function formatDate(date: Date) {
   });
 }
 
-// "1 day", "12 days", or "Same day" for 0
+// "1 day", "1,200 days", or "Same day" for 0
 export function daysText(days: number) {
   if (days === 0) return "Same day";
-  return days === 1 ? "1 day" : `${days} days`;
+  return days === 1 ? "1 day" : `${days.toLocaleString("en-US")} days`;
 }
 
 // Compares the deadline with the three forecast dates.

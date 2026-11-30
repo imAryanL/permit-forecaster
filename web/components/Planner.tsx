@@ -5,7 +5,7 @@
 import { useEffect, useRef, useState } from "react";
 import BrickWall from "@/components/BrickWall";
 import Permit from "@/components/Permit";
-import { ChoiceQuestion, CostQuestion, DateQuestion, DescriptionQuestion } from "@/components/Questions";
+import { ChoiceQuestion, CostQuestion, DateQuestion } from "@/components/Questions";
 import Result from "@/components/Result";
 import { formatDate, toDate, todayText } from "@/lib/dates";
 import { categoryQuestions, cities, cityName, cleanLabel, descriptionLabel, money } from "@/lib/labels";
@@ -38,9 +38,8 @@ function getSteps(answers: Answers, categories: string[], descriptions: string[]
   // only ask when there is more than one category to pick from
   if (answers.permitType === "" || categories.length > 1) steps.push("category");
   steps.push("cost");
-  // Orlando has no descriptions, and Miami picks from a list that some kinds of work don't have
-  const miamiHasNone = answers.city === "miami" && answers.permitType !== "" && descriptions.length === 0;
-  if (answers.city !== "orlando" && !miamiHasNone) steps.push("description");
+  // only Miami has a list of descriptions, and some kinds of work there don't have one
+  if (descriptions.length > 0) steps.push("description");
   steps.push("applyDate", "deadline");
   return steps;
 }
@@ -131,13 +130,9 @@ export default function Planner() {
         newDescriptions = await getJson(`/descriptions?${params}`);
         // if there's only one category, pick it for the user
         newAnswers.category = newCategories.length === 1 ? newCategories[0] : "";
-        // the category has to be asked again
-        newDone = newDone.filter((s) => s !== "category");
-        // in Miami the description comes from a list, so it has to be asked again too
-        if (answers.city === "miami") {
-          newAnswers.description = "";
-          newDone = newDone.filter((s) => s !== "description");
-        }
+        newAnswers.description = "";
+        // the category and description have to be asked again
+        newDone = newDone.filter((s) => s !== "category" && s !== "description");
       }
 
       setCategories(newCategories);
@@ -174,7 +169,7 @@ export default function Planner() {
     permitType: `What are you doing in ${cityName(answers.city)}?`,
     category: categoryQuestions[answers.city],
     cost: "About how much will it cost?",
-    description: descriptions.length > 0 ? "Which one fits best?" : "Describe the job in your own words",
+    description: "Which one fits best?",
     applyDate: "When will you apply?",
     deadline: "When do you need it approved?",
     result: "Here's when to expect it",
@@ -186,7 +181,7 @@ export default function Planner() {
     permitType: cleanLabel(answers.permitType),
     category: cleanLabel(answers.category),
     cost: money(answers.cost) || "Cost unknown",
-    description: descriptionLabel(answers.description, answers.city) || "No description",
+    description: descriptionLabel(answers.description) || "No description",
     applyDate: answers.applyDate ? `Apply ${formatDate(toDate(answers.applyDate))}` : "Apply today",
     deadline: answers.deadline ? `Need by ${formatDate(toDate(answers.deadline))}` : "No deadline",
   };
@@ -252,21 +247,13 @@ export default function Planner() {
             <CostQuestion saved={answers.cost} disabled={loading} onAnswer={(value) => saveAnswer("cost", value)} />
           )}
 
-          {step === "description" && descriptions.length > 0 && (
+          {step === "description" && (
             <ChoiceQuestion
-              choices={descriptions.map((text) => ({ value: text, label: descriptionLabel(text, answers.city) }))}
+              choices={descriptions.map((text) => ({ value: text, label: descriptionLabel(text) }))}
               saved={answers.description}
               disabled={loading}
               onAnswer={(value) => saveAnswer("description", value)}
               skipText="Mine isn't listed"
-            />
-          )}
-
-          {step === "description" && descriptions.length === 0 && (
-            <DescriptionQuestion
-              saved={answers.description}
-              disabled={loading}
-              onAnswer={(value) => saveAnswer("description", value)}
             />
           )}
 
@@ -304,8 +291,15 @@ export default function Planner() {
         <BrickWall bricks={bricks} currentStep={step} disabled={loading} onPick={goBack} />
       </section>
 
-      <aside className="lg:sticky lg:top-8">
-        <Permit answers={answers} days={days} hasDescription={steps.includes("description")} />
+      <aside className="min-w-0 lg:sticky lg:top-8">
+        <Permit
+          answers={answers}
+          days={days}
+          applyDone={done.includes("applyDate")}
+          // the category can be filled in without asking, when there is only one
+          hasDetails={steps.includes("category") || answers.category !== ""}
+          hasDescription={steps.includes("description")}
+        />
       </aside>
     </div>
   );

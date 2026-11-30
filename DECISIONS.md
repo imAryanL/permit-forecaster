@@ -250,3 +250,32 @@ What I found: `train.py` counted the top 60 descriptions and the work categories
 Fix: split first (`is_train`), count on training permits only, then apply the same lists to every permit. A test permit whose description or category isn't on the list becomes OTHER, the same as a new permit on the live site would.
 What changed: almost nothing. 26.16 / 27.90 / 22.02 before, 26.14 / 27.97 / 22.15 after. Still 18%, 24% and 27% better than the baseline. So the leak was real but tiny, and the gains don't come from it.
 Still open: the "permit types under 50 become OTHER" rule in the `clean_permits` view counts all months too (50 rows).
+
+**2026-11-29: Hide some answers in training and count newer permits more.**
+Why: the model was graded on full city records, but people on the website skip questions. Skipping the cost in Miami made the 50th about 37% worse (44.90 to 61.70).
+What I did: in training, hide the description on 15% of permits and the cost on another 15% (picked separately, so some lose both). Weight each permit so one from 180 days ago counts half as much as one from today, because city offices change over time.
+What I found, with every answer given (Aug-Oct test):
+| Percentile | Baseline | Before | Now | Now vs baseline |
+|---|---|---|---|---|
+| 50th | 31.99 | 26.13 | 25.94 | 19% better |
+| 80th | 37.02 | 27.98 | 27.69 | 25% better |
+| 90th | 30.21 | 22.12 | 21.94 | 27% better |
+Coverage is 48.5%, 79.1% and 89.7%. With the cost skipped, Miami's 50th went from 61.70 to 46.94. The price: Miami with every answer given got slightly worse (44.90 to 45.38).
+It was chosen on the May-July practice test, which agrees: 26.64 / 28.78 / 22.66 before, 26.43 / 28.15 / 22.23 now.
+
+**2026-11-29: `train.py` grades, `train.py --live` trains on everything.**
+Why: the live site should learn from the newest permits, but a model that saw the test months can't be graded on them. So plain `train.py` splits, grades and saves nothing, and `--live` learns from every permit and saves the models.
+
+**2026-11-29: Give `train.py` a fixed row order.**
+What I found: the scores changed a little between runs with no code change (25.94 / 27.61 / 21.93, then 25.90 / 27.62 / 21.90). Postgres doesn't promise a row order, and which permits get hidden depends on it.
+Fix: `ORDER BY id`. Four runs gave exactly 25.94 / 27.69 / 21.94. The improvement over the baseline is the same either way.
+
+**2026-11-29: Only ask for a description in Miami, and let people pick it from a list.**
+Why: Miami's descriptions are standard phrases the model knows. In Chicago, San Francisco and Austin, people would type their own words, which almost never match the top 60, and the word count would look wrong. I simulated a short typed description (4 to 10 words): coverage at the 80th fell from 79% to 72% in Chicago and from 77% to 71% in San Francisco. Skipping the question gave 78% and 76%, with about the same pinball. Austin was about the same either way. So I removed it.
+What I didn't do: match typed text to known descriptions with embeddings or an LLM. In the Aug-Oct test only 3% of Chicago, 0.3% of San Francisco and 12% of Austin permits have a top-60 description, so matching has little to gain. (San Francisco was about 11% until most roofing permits dropped out of its data in July 2026, cause unknown.) A model that reads the full text is untested.
+
+**2026-11-29: Keep all 5 cities.**
+Why: I thought about dropping San Francisco, the weakest city. But the model still beats the baseline there (4 to 5%), and dropping it wouldn't improve the others.
+
+**2026-11-29: Replace the placeholder test with 17 real ones.**
+Why: the only test was `1 + 1 == 2`, so a green check meant nothing. The new ones check the forecast rules and the API, including two bugs that really happened (a negative Orlando forecast and an Orlando crash). They use pretend models because the real ones aren't in git. The code was broken on purpose seven ways and at least one test failed each time.

@@ -44,7 +44,7 @@ const specialLabels: Record<string, string> = {
   "otc alterations permit": "Small alteration (over the counter)",
   "additions alterations or repairs": "Addition, alteration or repair",
   "new construction wood frame": "New wood-frame building",
-  "new construction": "New building",
+  "new construction": "New building (not wood frame)",
   "sign - erect": "New sign",
   "1 family dwelling": "Single-family home",
   "2 family dwelling": "Two-family home",
@@ -105,9 +105,9 @@ export function cleanLabel(text: string) {
 }
 
 // Miami's descriptions are standard phrases from the city, so they need cleaning up.
-// "FLAT ROOF|TILE ROOF" becomes "Flat roof, tile roof". Other cities' are what the user typed.
-export function descriptionLabel(text: string, city: string) {
-  if (text === "" || city !== "miami") return text;
+// "FLAT ROOF|TILE ROOF" becomes "Flat roof, tile roof".
+export function descriptionLabel(text: string) {
+  if (text === "") return "";
 
   const label = text
     .toLowerCase()

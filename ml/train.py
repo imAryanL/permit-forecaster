@@ -23,9 +23,11 @@ def pinball_loss(real, forecast, percentile):
     too_high = (forecast - real).clip(lower=0)
     return (percentile * too_low + (1 - percentile) * too_high).mean()
 
+# the same row order every time, so the scores repeat
 query = """
     SELECT city, permit_type, work_category, description, cost, applied_date, issued_date, wait_days
     FROM clean_permits
+    ORDER BY id
 """
 
 connection = psycopg.connect(database_url)
