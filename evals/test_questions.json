@@ -1,0 +1,2190 @@
+[
+  {
+    "city":"austin",
+    "description":"EPLAN: RESIDENTIAL EXPEDITED REVIEW -  AUTOFILL\/HEATED POOL UNIT A",
+    "answers":[
+      {
+        "permit_type":"Electrical Permit",
+        "work_category":"New"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"CREATE A ACCESS HOLE BY THE HALL BATHROOM 2 FOOT BY 2 FOOT HOLE WILL BE MADE AND TUNNEL UNDER 12 TO 15 FEET TO CORRECT FALL ON THE MAIN DRAIN LINE AND SUPPORT WITH CLEVIS HANGERS.",
+    "answers":[
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"Repair"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"TOTAL DEMO OF SFR 3819 SQ FT CIRCA 1981 \n\n***THE BUILDING SHALL NOT BE DEMOLISHED UNTIL AFTER THE CONTRACTOR HAS FULFILLED THE NEIGHBOR NOTIFICATION REQUIREMENTS OUTLINED IN STEPS 5 & 6 OF THE DEMOLITION WEBPAGE.***",
+    "answers":[
+      {
+        "permit_type":"Building Permit",
+        "work_category":"Demolition"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"INSTALL GENERATOR",
+    "answers":[
+      {
+        "permit_type":"Electrical Permit",
+        "work_category":"Repair"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"REPLACEMENT OF COMPLETE EXISTING CENTRAL HEAT AND AIR SYSTEM WITH OR WITHOUT DUCT WORK BRYAN SHAW",
+    "answers":[
+      {
+        "permit_type":"Mechanical Permit",
+        "work_category":"Change Out"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"REPLACE WATER HEATER",
+    "answers":[
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"Change Out"
+      },
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"Repair"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"POND UPGRADE",
+    "answers":[
+      {
+        "permit_type":"Electrical Permit",
+        "work_category":"Upgrade"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"NEW CONSTRUCTION SFR IN THE ETJ 1720 SQFT",
+    "answers":[
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"New"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"REPLACEMENT OF AN EXISTING WATER HEATER WATER HEATER CHANGE OUT \n\n530 ASPEN DRIVE AUSTIN TX 78737",
+    "answers":[
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"Change Out"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"REPAIRING CAST IRON UNDER PIER AND BEAM HOUSE",
+    "answers":[
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"Repair"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"NEW AUTOFILL POOL\/SPA FOR SINGLE FAMILY RESIDENCE (WITH PLUMBING PERMIT)",
+    "answers":[
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"New"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"PHASE B OF INTERIOR RENOVATION TO EXISTING INDUSTRIAL FACILITY CU AREA WITH ADDED NEW EXTERIOR EQUIPMENT INCLUDING WET SCRUBBER.",
+    "answers":[
+      {
+        "permit_type":"Electrical Permit",
+        "work_category":"Addition and Remodel"
+      },
+      {
+        "permit_type":"Mechanical Permit",
+        "work_category":"Addition and Remodel"
+      },
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"Addition and Remodel"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"REPLACE METER CAN SOCKET INTERNALS THAT ARE DAMAGED.\nREPLACE WIRE FROM METER CAN TO TAP BLOCK IN GUTTER. \nNO ESPA REQUIRED PER AUSTIN ENERGY.",
+    "answers":[
+      {
+        "permit_type":"Electrical Permit",
+        "work_category":"Repair"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"EXPRESS - REPLACE 3 WINDOWS",
+    "answers":[
+      {
+        "permit_type":"Building Permit",
+        "work_category":"Repair"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"GAS WORK ASSOCIATED WITH GENERATOR INSTALLATION",
+    "answers":[
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"Repair"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"CRAIG - 40-25412 - DISCONNECT\/RECONNECT POWER TO TIE IN PV COMPONENT AND UPGRADING MSP TO 200 AMPS. 125 AMP MAIN BREAKER. UPGRADING REVENUE METER TO 200 AMPS.",
+    "answers":[
+      {
+        "permit_type":"Electrical Permit",
+        "work_category":"Upgrade"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"(TWORZYDLO MICHAEL) - INSTALLATION OF CIRCUIT FOR ELEC. VEHICLE CHARGING STATION - ESIP",
+    "answers":[
+      {
+        "permit_type":"Electrical Permit",
+        "work_category":"Special Inspections Program"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"GARNER S401 C LEFT NEW - 1 STORY SFR W\/ 3 BEDROOMS 2 BATHROOMS ATTACHED 2 CAR GARAGE COVERED ENTRY PORCH AND PATIO REQUIRED PARKING: 2.",
+    "answers":[
+      {
+        "permit_type":"Building Permit",
+        "work_category":"New"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"NEW CONSTRUCTION OF 2 STORY SFR 5 BEDS 3.5 BATHS ATTACHED GARAGE",
+    "answers":[
+      {
+        "permit_type":"Building Permit",
+        "work_category":"New"
+      },
+      {
+        "permit_type":"Electrical Permit",
+        "work_category":"New"
+      },
+      {
+        "permit_type":"Mechanical Permit",
+        "work_category":"New"
+      },
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"New"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"RETROACTIVELY PERMIT REAR COVERED PATIO ADDITION. DEMOLISH UNPERMITTED TRELLIS. INTERIOR REMODEL OF KITCHEN PRIMARY BATHROOM AND LAUNDRY ROOM.",
+    "answers":[
+      {
+        "permit_type":"Building Permit",
+        "work_category":"Addition and Remodel"
+      },
+      {
+        "permit_type":"Electrical Permit",
+        "work_category":"Addition and Remodel"
+      },
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"Addition and Remodel"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"UNIT A - REPLACEMENT OF COMPLETE EXISTING CENTRAL HEAT AND AIR SYSTEM WITH OR WITHOUT DUCT WORK",
+    "answers":[
+      {
+        "permit_type":"Mechanical Permit",
+        "work_category":"Change Out"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"*PARTIAL DEMO. OVER 50% OF EXTERIOR WALLS* EPLAN: RESIDENTIAL EXPEDITED REVIEW - ADDITION AND REMODEL TO EXISTING 2-STORY SINGLE FAMILY RES. [3BED 2.5BATH] WORK TO INCLUDE: FIRST FLOOR ADDITION SECOND FLOOR ADDITION INTERIOR REMODEL NEW BEDS NEW BATHS [5BED 4.5BATH].",
+    "answers":[
+      {
+        "permit_type":"Mechanical Permit",
+        "work_category":"Addition and Remodel"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"EXPRESS: TUB TO SHOWER CONVERSION VALVE REPLACEMENT DRYWALL REPAIR",
+    "answers":[
+      {
+        "permit_type":"Building Permit",
+        "work_category":"Repair"
+      },
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"Repair"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"NEW CONSTRUCTION OF GARAGE FOR URBANA YARDHOMES \n\nSP-2024-0472C",
+    "answers":[
+      {
+        "permit_type":"Building Permit",
+        "work_category":"New"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"INSTALLATION OF A 253.55 KW ROOF MOUNTED SOLAR PV SYSTEM.  INSTALL INCLUDES MODULES INVERTERS RACKING AND OTHER NECESSARY EQUIPMENT.",
+    "answers":[
+      {
+        "permit_type":"Electrical Permit",
+        "work_category":"Remodel"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"SLAB PENETRATION IN GARAGE TO REPLACE RUNNING TRAP UNDER SLAB.\n3X3 ACCESS HOLE",
+    "answers":[
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"Repair"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"REPLACEMENT OF COMPLETE EXISTING CENTRAL HEAT AND AIR SYSTEM WITH OR WITHOUT DUCT WORK MICHAEL SHOTWELL",
+    "answers":[
+      {
+        "permit_type":"Mechanical Permit",
+        "work_category":"Change Out"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"REPLACEMENT OF COMPLETE EXISTING CENTRAL HEAT AND AIR SYSTEM WITH OR WITHOUT DUCT WORK LIKE FOR LIKE: 3.5 TON HORIZONTAL GAS",
+    "answers":[
+      {
+        "permit_type":"Mechanical Permit",
+        "work_category":"Change Out"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"APPROX. 50 TRENCH TO REPLACE MAIN SEWER LINE",
+    "answers":[
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"Repair"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"EPLAN: EXPEDITED REVIEW - NEW CONSTRUCTION OF 7 4-STORY MULTI-FAMILY BLDG (425647 SF).",
+    "answers":[
+      {
+        "permit_type":"Electrical Permit",
+        "work_category":"New"
+      },
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"New"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"CONSTRUCT NEW DRIVEWAY APPROACH OF 35 FT AND SIDEWALK OF 242 LF\n\nSP-2018-0006C\n2022 068338 000 00 SSI \n\n*** KEEPING THE CURRENT SIDEWALK OPEN FOR THE PEDESTRIAN. ONCE THE NEW SHARED PATH IS BUILT CUSTOMER WILL OPEN IT FOR THE PEDESTRIAN AND REMOVE THE EXISTING SIDEWALK.",
+    "answers":[
+      {
+        "permit_type":"Driveway \/ Sidewalks",
+        "work_category":"New"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"PARTIAL DEMOLITION OF EXISTING 1-STORY SINGLE FAMILY RESIDENCE. ADDITION\/REMODEL KITCHEN AND FLOOR PLAN REMODEL ADD BATHROOMS REPLACE COVERED PORCH AND CARPORT ADDITION OF MASTER BEDROOM AND BATHROOM. 3 BEDROOMS 3 BATHROOMS",
+    "answers":[
+      {
+        "permit_type":"Building Permit",
+        "work_category":"Addition and Remodel"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"NEW CABANA\/ ACCESSORY STRUCTURE TO BLDG. 1 CONTAINING CONDITIONED HALF BATHROOM AND STORAGE WITH ATTACHED COVERED PORCH.",
+    "answers":[
+      {
+        "permit_type":"Electrical Permit",
+        "work_category":"New"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"NEW POOL IN FOUR-UNIT USE. ACCESSORY TO BUILDING 1",
+    "answers":[
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"New"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"REPLACEMENT OF COMPLETE EXISTING CENTRAL HEAT AND AIR SYSTEM WITH OR WITHOUT DUCT WORK 3 TON 15 SEER COMPLETE GAS SYSTEM IN CLOSET",
+    "answers":[
+      {
+        "permit_type":"Mechanical Permit",
+        "work_category":"Change Out"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"INTERIOR REMODEL NEW CONDIONED STORAGE ROOM WITHIN AN EXISTING OFFICE WAREHOUSE",
+    "answers":[
+      {
+        "permit_type":"Building Permit",
+        "work_category":"Remodel"
+      },
+      {
+        "permit_type":"Electrical Permit",
+        "work_category":"Remodel"
+      },
+      {
+        "permit_type":"Mechanical Permit",
+        "work_category":"Remodel"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"EPLAN: RESIDENTIAL EXPEDITED REVIEW - ADDITION AND REMODEL TO EXISTING SINGLE FAMILY RES. WORK TO INCLUDE REMODEL OF EXISTING GARAGE INTO LIVING SPACE WITH A BEDROOM HALLWAY ADDITION OF COVD PATIO CONNECTING TO NEW 2-STORY 2-CAR STRUCTURE WITH A STUDIO ABOVE",
+    "answers":[
+      {
+        "permit_type":"Building Permit",
+        "work_category":"Addition and Remodel"
+      },
+      {
+        "permit_type":"Electrical Permit",
+        "work_category":"Addition and Remodel"
+      },
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"Addition and Remodel"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"NEW IRRIGATION SYSTEM INSTALLATION",
+    "answers":[
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"Irrigation"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"NEW CONSTRUCTION ACCESSORY USE IN-GROUND POOL.",
+    "answers":[
+      {
+        "permit_type":"Building Permit",
+        "work_category":"New"
+      },
+      {
+        "permit_type":"Electrical Permit",
+        "work_category":"New"
+      },
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"New"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"60A TEMPORARY POWER FOR CONSTRUCTION",
+    "answers":[
+      {
+        "permit_type":"Electrical Permit",
+        "work_category":"Homebuilder Loop"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"EPLAN: RESIDENTIAL EXPEDITED REVIEW - NEW CONSTRUCTION OF A 2-STORY SINGLE FAMILY RES. [5BED 4.5BATH] WITH HABITABLE ATTIC ATTACHED GARAGE\/CARPORT",
+    "answers":[
+      {
+        "permit_type":"Mechanical Permit",
+        "work_category":"New"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"REPLACEMENT OF AN EXISTING WATER HEATER REPLACE NAVIEN 210\/A TANKLESS LOCATED: IN LAUNDRY ROOM",
+    "answers":[
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"Change Out"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"RESIDENTIAL RETAINING WALL  SP-2024-0035D",
+    "answers":[
+      {
+        "permit_type":"Building Permit",
+        "work_category":"New"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"REPLACEMENT OF COMPLETE EXISTING CENTRAL HEAT AND AIR SYSTEM WITH OR WITHOUT DUCT WORK REPLACEMENT OF HVAC SYSTEM WITHOUT DUCT WORK FOR UNIT 242",
+    "answers":[
+      {
+        "permit_type":"Mechanical Permit",
+        "work_category":"Change Out"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"REPLACEMENT OF AN EXISTING WATER HEATER REPLACED 80 GALLON HYBRID WATER HEATER",
+    "answers":[
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"Change Out"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"TOTAL DEMO OF SFR 900 SQFT CIRCA 1952",
+    "answers":[
+      {
+        "permit_type":"Building Permit",
+        "work_category":"Demolition"
+      },
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"Demolition"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"FIRST TIME FINISH-OUT ON FLOOR 30 FOR A BUSINESS ADMIN OFFICE. ACCESS CONTROL REQUESTED.",
+    "answers":[
+      {
+        "permit_type":"Building Permit",
+        "work_category":"Remodel"
+      },
+      {
+        "permit_type":"Electrical Permit",
+        "work_category":"Remodel"
+      },
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"Remodel"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"NEW IN-GROUND POOL AND CONCRETE PATIO DECKING. POOL EQUIPMENT AT THE REAR OF EXISTING RESIDENTIAL STRUCTURE.",
+    "answers":[
+      {
+        "permit_type":"Building Permit",
+        "work_category":"New"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"1089 SF OF LEVEL 2 INTERIOR RENOVATIONS TO CREATE SUITE 220 FOR MEDICAL OFFICE USE. A C.O. IS REQUIRED FOR THIS SUITE.",
+    "answers":[
+      {
+        "permit_type":"Electrical Permit",
+        "work_category":"Remodel"
+      }
+    ]
+  },
+  {
+    "city":"austin",
+    "description":"REPLACEMENT OF SEWER LINE FROM HOUSE TO TAP CONNECTION EXISTING PLUMBING IT HAS 2 BELIES AND HAS ALSO COME LOOSE AT THE SEWER CONNECTION OF THE SEWER .APPROXIMATELY 50FT LINEAR FEET. \nPEOPLE LIVE IN PROPERTY .",
+    "answers":[
+      {
+        "permit_type":"Plumbing Permit",
+        "work_category":"Repair"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":": ERECT A NEW TWO-STORY FRAME RESIDENTIAL BUILDING CONSISTING OF ONE (1) DWELLING UNIT AT THE FIRST FLOOR DUPLEX DOWN WITH THE BASEMENT LEVEL AND ONE (1) DWELLING UNIT LOCATED AT THE SECOND (TOTAL OF TWO (2) DWELLING UNITS), INCLUDING A FRONT ENTRY PORCH, A REAR TWO-STORY WOOD DECK, A DETACHED TWO-CAR FRAME GARAGE & ONE OPEN PARKING SPACE, INSTALL NEW WOOD AND METAL FENCING AS INDICATED ON THE ARCHITECTURAL PLANS.THE SCOPE OF WORK INCLUDES: ARCHITECTURAL, PLUMBING , HVAC AND ELECTRICAL SYSTEMSCURRENT USE: VACANT LOTPROPOSED USE: TWO (2) DWELLING UNITS (2 D.U.)",
+    "answers":[
+      {
+        "permit_type":"PERMIT - NEW CONSTRUCTION",
+        "work_category":"SELF CERT"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"SCOPE: ROOF REPLACEMENT. AREA: 1400 SQ. FT. ROOF COVERING: MINERAL - SURFACED ROLL ROOFING. LOCATION: MAIN HOUSE. IL ROOFING CONTRACTOR LICENSE: 104019663.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"PURPOSE: NEW\/REPLACEMENT INSTALLATION. WOOD FENCE - 6'-0' ' (HEIGHT) X 71'-0' ' (LENGTH). LOCATION: SOUTH PROPERTY LINE TOWARDS THE REAR.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"PURPOSE: NEW\/REPLACEMENT INSTALLATION. WOOD FENCE - 7'-0' ' (HEIGHT) X 563'-0' ' (LENGTH). LOCATION: PROJECT SITE.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"REPAIR OR IN-KIND REPLACEMENT OF 11 PLUMBING FIXTURES AS DESCRIBED IN PERMIT APPLICATION.  REPAIR OR IN-KIND REPLACEMENT OF HOT WATER HEATER(S).  INCLUDES REPAIR OR REPLACMENT OF PLUMBING PIPING.  LOCATIONS: 2 RESIDENTIAL UNIT(S), 0 NON-RESIDENTIAL UNIT(S), EACH UNIT.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"SELFCERT 2019 CBRC: REVISION TO PERMIT #101079788 TO INCLUDE INTERIOR ALTERATIONS TO EXISTING 8TH FLOOR OFFICE SPACE. NO CHANGE TO EXISTING USE. (OCCUPANCY B \/ CONSTRUCTION TYPE 1A)",
+    "answers":[
+      {
+        "permit_type":"PERMIT - RENOVATION\/ALTERATION",
+        "work_category":"SELF CERT"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"PROPOSED RENOVATIONS OF AN CONDOMINIUM UNIT ROOFTOP DECK (PROPOSED SAUNA, HOT TUB, BENCH, RAILINGS, AND SEATING AREA) IN AN EXISTING 4 STORY MIXED USE BUILDING, PER PLANS",
+    "answers":[
+      {
+        "permit_type":"PERMIT - RENOVATION\/ALTERATION",
+        "work_category":"STANDARD PLAN REVIEW"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"SCOPE: ROOF RECOVER. AREA: 9650 SQ. FT. ROOF COVERING: OTHER. LOCATION: ROOF - SECTION 3 (MIDDLE SECTION OF ROOF). IL ROOFING CONTRACTOR LICENSE: 104020897.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"2019 CBRC: EXCAVATE THE EXISTING BASEMENT AND EXTEND THE EXISTING INTERIOR STAIRCASE TO DUPLEX THE EXISTING BASEMENT AS PER PLAN. INTERIOR ALTERATION TO THE EXISTING FIRST AND SECOND FLOOR AS PER PLAN (OCCUPANCY GROUP R5, TYPE IIIA CONSTRUCTION)",
+    "answers":[
+      {
+        "permit_type":"PERMIT - RENOVATION\/ALTERATION",
+        "work_category":"STANDARD PLAN REVIEW"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"REPAIR OR IN-KIND REPLACEMENT OF 0 PLUMBING FIXTURES AS DESCRIBED IN PERMIT APPLICATION.  INCLUDES REPAIR OR REPLACMENT OF PLUMBING PIPING.  LOCATIONS: 0 RESIDENTIAL UNIT(S), 2 NON-RESIDENTIAL UNIT(S), 1 INTERIOR COMMON AREAS, WAX ROOM 5.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"ELECTRICAL MAINTENANCE PERMIT. OCCUPANCY: ASSEMBLY. START DATE: 8\/31\/2026. END DATE: 9\/30\/2026. ALL WORK UNDER THIS PERMIT MUST BE PERFORMED BY EMPLOYEES OF THE LISTED ELECTRICAL CONTRACTOR. THE ELECTRICAL CONTRACTOR MUST MAINTAIN COMPLETE WRITTEN RECORDS OF ALL WORK PERFORMED UNDER THIS PERMIT AND MAKE THOSE RECORDS AVAILABLE TO THE BUILDING COMMISSIONER UPON REQUEST.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"COMPLEX DEMOLITION: WRECK AND REMOVE A 1 STORY METAL\/FRMAE BUILDING (#1, TRUCK REPAIR\/STORAGE)",
+    "answers":[
+      {
+        "permit_type":"PERMIT - WRECKING\/DEMOLITION",
+        "work_category":"DEMOLITION PERMIT"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"LINE VOLTAGE ELECTRICAL WORK. REPAIR OR ALTER DEVICES ON EXISTING CIRCUITS. RECEPTACLE OUTLETS: 0 . LIGHTING OUTLETS: 39. SPECIFIC LOCATION: SOUTHEAST CORNER ON THE 1ST FLOOR.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"2019 CBC: FULL BUILDING PERMIT FOR NEW CONSTRUCTION OF A 3-STORY CULTURAL EXHIBIT BUILDING WITH ROOFTOP OBSERVATION DECK AND ACCESSORY STRUCTURE. FOLLOWS BELOW-GRADE CONSTRUCTION PERMIT 101077808 AND REVISION TO BELOW-GRADE CONSTRUCTION PERMIT 101080714. (OCCUPANCY GROUPS A-3, U; TYPE IB CONSTRUCTION) CONSULTANT REVIEWER: V3 COMPANIES OF IL",
+    "answers":[
+      {
+        "permit_type":"PERMIT - NEW CONSTRUCTION",
+        "work_category":"DIRECT DEVELOPER SERVICES"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"2019 CBC: RENOVATION OF STOREFRONT OF THE EXISTING RETAIL BUILDING AT 48 E OAK STREET, CHICAGO, ILLINOIS.THE PROPOSED CONSTRUCTION WORK SHALL HAVE NEW STOREFRONT SYSTEM, NEW ENTRY DOOR AND NEW FINISHES, AS PER PLANS. SIGNAGES TO BE UNDER SEPARATE PERMIT BY SIGN VENDOR.NO STRUCTURAL ALTERATIONS ARE PROPOSED.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - RENOVATION\/ALTERATION",
+        "work_category":"SELF CERT"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"LINE VOLTAGE ELECTRICAL WORK. NEW PERMANENT 200 AMP SERVICE DISCONNECTING MEANS WITH 1 CIRCUITS. RECEPTACLE OUTLETS: 1 . LIGHTING OUTLETS: 0. SPECIFIC LOCATION: MAIN PANEL, METER, EXTERIOR.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"COMPLETE INTERIOR REMODEL OF EXISTING TWO-UNIT RESIDENCE INCLUDING NEW MECHANICAL, ELECTRICAL, AND PLUMBING SYSTEMS. FINISH BASEMENT TO BE INCLUDED WITH FIRST FLOOR UNIT.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - RENOVATION\/ALTERATION",
+        "work_category":"STANDARD PLAN REVIEW"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"PURPOSE: NEW\/REPLACEMENT INSTALLATION. VINYL\/PVC FENCE - 6'-0' ' (HEIGHT) X 117'-0' ' (LENGTH). LOCATION: BACKYARD.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"LINE VOLTAGE ELECTRICAL WORK. REPAIR OR ALTER DEVICES ON EXISTING CIRCUITS. RECEPTACLE OUTLETS: 1 . LIGHTING OUTLETS: 0. 20 KWH LITHIUM ION ENERGY STORAGE SYSTEM. SPECIFIC LOCATION: OUTSIDE\/INSIDE NEAR PANEL.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":": SECOND-FLOOR ADDITION AND INTERIOR REMODELING WITH A FIRST-FLOOR DECK FOR AN EXISTING ONE-STORY SINGLE-FAMILY RESIDENCE (SFR) WITH A BASEMENT. INSTALLATION OF NEW 6-FOOT IRON AND 6-FOOT WOOD FENCES. (OCCUPANCY: R-5, TYPE V-A). ALL WORK AS PER PLANS.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - RENOVATION\/ALTERATION",
+        "work_category":"SELF CERT"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"2019 CBRC: ALTERATION TO EXISTING TENANT SPACE OF 800SF AT FIRST FLOOR KEEPING THE OCCUPANCY SAME AS GROUP-B (BUSINESS) FOR NON STRUCTURAL INTERIOR RENOVATION INCLUDING DEMOLITION & CONSTRUCTION OF DRY WALLS, CEILINGS, CASEWORK, PLUMBING, HVAC AND ELECTRICAL WORKS.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - RENOVATION\/ALTERATION",
+        "work_category":"SELF CERT"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"2019 CBRC INTERIOR AND EXTERIOR ALTERATIONS TO DE-CONVERT EXISTING 3 STORY 2 DWELLING UNIT BUILDING TO SINGLE FAMILY RESIDENCE WITH 1 STORY 105 SQ' REAR ADDITION AND PROPOSED DORMER (CON TYPE VA S13D OCC R5)",
+    "answers":[
+      {
+        "permit_type":"PERMIT - RENOVATION\/ALTERATION",
+        "work_category":"STANDARD PLAN REVIEW"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"INSTALL SOLAR PANELS ON ROOF OF ACCESSORY BUILDING. ROOF TYPE: SLOPED (2:12 TO 5:12). INVERTER OUTPUT: 10 KW. ARRAY OUTPUT: 5.4 KW.   INCLUDES 13.5 KWH ENERGY STORAGE SYSTEM.  LOCATION: ROOF PLANES OF DETACHED STRUCTURE. ICC DISTRIBUTED GENERATION INSTALLER CERT. #18-0817.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"SCOPE: NONSTRUCTURAL INTERIOR REPLACEMENT OF FINISHES AT KITCHEN AND BATHROOM, NEW PLUMBING FIXTURES AND ELECTRICAL THROUGHOUT, RECONFIGURATION OF CLOSET AND BEDROOM PARTITIONS, REMOVAL OF KITCHEN ISLAND. LOCATIONS: 1 RESIDENTIAL UNIT(S), 0 NON-RESIDENTIAL UNIT(S), UNIT F519 - 5TH FLR.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"FIRE ALARM: MODIFICATION OF EXISTING SYSTEM. ASSOCIATED BUILDING PERMIT:101084579. AFFECTS: 0 DWELLING UNITS; 1 NON-RESIDENTIAL UNITS. HIGH-RISE BUILDING: YES. VOICE COMMUNICATION: YES. SPECIAL LOCKING: NO. MONITORING TYPE: SUPERVISING STATION . SPECIFIC LOCATION: 2ND FLOOR.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"INSTALL SOLAR PANELS ON ROOF OF PRINCIPAL BUILDING. ROOF TYPE: STEEP (>5:12). INVERTER OUTPUT: 10 KW. ARRAY OUTPUT: 13.95 KW.   INCLUDES 13.5 KWH ENERGY STORAGE SYSTEM.  LOCATION: ROOF PLANES OF HOME. ICC DISTRIBUTED GENERATION INSTALLER CERT. #18-0817.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"TUCKPOINTING AND UNIT MASONRY REPAIR \/ REPLACEMENT: 3000 SQ. FT., LINTEL QTY. 0, MAX. LENGTH 0. LOCATION: SIDE MASONRY WALLS; BRICKS AT BASE; MASONRY REPAIR.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"SCOPE: ROOF REPLACEMENT. AREA: 1048 SQ. FT. ROOF COVERING: BUILT-UP ROOF. LOCATION: ROOFING. IL ROOFING CONTRACTOR LICENSE: 104.02068.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"LINE VOLTAGE ELECTRICAL WORK. REPAIR OR ALTER DEVICES ON EXISTING CIRCUITS. RECEPTACLE OUTLETS: 1 . LIGHTING OUTLETS: 1. SPECIFIC LOCATION: GLADSTONE PARK THROWBACK MUSIC FEST.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"2019 CBRC: INTERIOR ALTERATIONS RESIDENTIAL UNIT 6404. WORK INCLUDES NEW PARTITIONS, FINISHES, MECHANICAL, ELECTRICAL, AND PLUMBING. R2-RESIDENTIAL AND CONSTRUCTION TYPE 1A",
+    "answers":[
+      {
+        "permit_type":"PERMIT - RENOVATION\/ALTERATION",
+        "work_category":"SELF CERT"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"PERMIT EXPIRES ON 11\/16\/2026 ERECTION STARTS: 9\/17\/2026, ERECTION ENDS: 9\/23\/2026.  CBC2019 - 2026 RIOT FEST TRUSS TOWER AT DOUGLASS PARK ON SEPT 18-20, 2026 WITH SETUP SEPT 17 AND TAKEDOWN SEPT 23, 2026. RIOT FEST CORP. WITH BIGTENT EVENTS.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - NEW CONSTRUCTION",
+        "work_category":"STANDARD PLAN REVIEW"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"LINE VOLTAGE ELECTRICAL WORK. ADD 5 CIRCUITS TO EXISTING 100 AMP SERVICE DISCONNECTING MEANS. RECEPTACLE OUTLETS: 1 . LIGHTING OUTLETS: 8. SPECIFIC LOCATION: BACK STAIRS 1ST FLOOR TO BASEMENT; 1ST FLOOR REAR.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"TUCKPOINTING AND UNIT MASONRY REPAIR \/ REPLACEMENT: 250 SQ. FT., LINTEL QTY. 0, MAX. LENGTH 0. LOCATION: EXTERIOR FACADE, ALL ELEVATIONS.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"REPAIR OR IN-KIND REPLACEMENT OF 2 PLUMBING FIXTURES AS DESCRIBED IN PERMIT APPLICATION.  REPAIR OR IN-KIND REPLACEMENT OF HOT WATER HEATER(S).  INCLUDES REPAIR OR REPLACMENT OF PLUMBING PIPING.  LOCATIONS: 0 RESIDENTIAL UNIT(S), 1 NON-RESIDENTIAL UNIT(S),  EXTERIOR WORK, BATHROOM AND MECHANICAL ROOM.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"2019 CBRC: PROPOSED 2ND FLOOR ADDITION W\/DECK, REAR DECK, 6' IRON FENCE W\/GATE, AND INTERNAL RENOVATIONS IN AN EXISTING 1 STORY SFR, PER PLANS.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - RENOVATION\/ALTERATION",
+        "work_category":"STANDARD PLAN REVIEW"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"-2019-CBRC, RS-3 ZONING, TYPE III-A CONSTRUCTION,R-5 OCCUPANCY. ARCHITECTURAL CONSULTATION FOR NEW SINGLE FAMILY BUILDING,WITH EXISTING 2-STORY FRAME BUILDING AND BASEMENT. NEW REAR AND FRONT METAL POTCHES. NEW ARCHITECTURAL, MECHANICAL, ELECTRICAL AND PLUMBING AS PER PLANS.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - NEW CONSTRUCTION",
+        "work_category":"STANDARD PLAN REVIEW"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"NEW DETACHED WOOD FRAME GARAGE. DIMENSIONS AND SETBACKS PER APPLICATION. BUILDING OUTSIDE DIMENSIONS: 22'-0' ' X20'-0' '. HIP ROOF HEIGHT TO PEAK: 15'-0' '.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"TUCKPOINTING AND UNIT MASONRY REPAIR \/ REPLACEMENT: 150 SQ. FT., LINTEL QTY. 0, MAX. LENGTH 0. CONCRETE MASONRY REPAIR \/ REPLACEMNT: 400SQ. FT., EXCAVATION = NO. LOCATION: OPEN AIR COOLING TOWER SPACE.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"INSTALL SOLAR PANELS ON ROOF OF ACCESSORY BUILDING. ROOF TYPE: STEEP (>5:12). INVERTER OUTPUT: 10 KW. ARRAY OUTPUT: 7.2 KW.   INCLUDES 13.5 KWH ENERGY STORAGE SYSTEM.  LOCATION: ROOF PLANES OF DETACHED STRUCTURE. ICC DISTRIBUTED GENERATION INSTALLER CERT. #18-0817.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"ROMA'S KITCHEN LLCNEW AWNING ID SIGN LOCATION: WEST ELEVATIONSIGN FACING: DAMEN AVE.READS: ROMA 'S KITCHEN",
+    "answers":[
+      {
+        "permit_type":"PERMIT - SIGNS",
+        "work_category":"SIGN PERMIT"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"TEMPORARY SCAFFOLDING: QTY: 1,  MAX. LENGTH: 255 FT., MAX. HEIGHT: 80 FT. LOCATION: N, S, W ELEVATIONS. PERMIT EXPIRATION DATE: 365 DAYS FROM PERMIT ISSUED DATE   THIS PERMIT IS NOT VALID WITHOUT CORRESPONDING CDOT PUBLIC WAY PERMIT.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"REPAIR OR IN-KIND REPLACEMENT OF 2 PLUMBING FIXTURES AS DESCRIBED IN PERMIT APPLICATION.  INCLUDES REPAIR OR REPLACMENT OF PLUMBING PIPING.  LOCATIONS: 1 RESIDENTIAL UNIT(S), 0 NON-RESIDENTIAL UNIT(S), UNIT 2 BATHROOM.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"SCOPE: ROOF REPLACEMENT. AREA: 1345 SQ. FT. ROOF COVERING: OTHER. LOCATION: ALL OF ROOF. IL ROOFING CONTRACTOR LICENSE: 104.02075.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"TUCKPOINTING AND UNIT MASONRY REPAIR \/ REPLACEMENT: 200 SQ. FT., LINTEL QTY. 4, MAX. LENGTH 3. LOCATION: FRONT AND REAR ELEVATION.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"LIMITED REPAIR (25% OR LESS) FOR WOOD DECK (NON-ROOFTOP) (QUANTITY: 1, LOCATION: REAR OF BUILDING).  LANDING: 120 SQUARE FEET.  LANDING NOT MORE THAN 6 FEET ABOVE GROUND.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"SCOPE: ROOF REPLACEMENT. AREA: 8481 SQ. FT. ROOF COVERING: BUILT-UP ROOF. LOCATION: ROOF OF BUILDING. IL ROOFING CONTRACTOR LICENSE: 104.01832.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"LINE VOLTAGE ELECTRICAL WORK. REPAIR OR ALTER DEVICES ON EXISTING CIRCUITS. RECEPTACLE OUTLETS: 3 . LIGHTING OUTLETS: 3. SPECIFIC LOCATION: EXHIBIT HALL.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"SCOPE: PERIMETER DRAINING SYSTEM WITH SUMP PUMP INSTALL AND DEDICATGED ELECTRICAL. LOCATIONS: 1 RESIDENTIAL UNIT(S), 0 NON-RESIDENTIAL UNIT(S), 1 INTERIOR COMMON AREAS, EXTERIOR WORK, MAIN FLOOR\/OUTSIDE. LOCATIONS: 1 RESIDENTIAL UNIT(S), 0 NON-RESIDENTIAL UNIT(S), 1 INTERIOR COMMON AREAS, BASEMENT.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"SCOPE: ROOF REPLACEMENT. AREA: 1078 SQ. FT. ROOF COVERING: ASPHALT SHINGLES. LOCATION: COMPLETE TEAR OFF (ROOF) AND RE-ROOFING. IL ROOFING CONTRACTOR LICENSE: 104019716.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"chicago",
+    "description":"SCOPE: ROOF REPAIR. AREA: 1800 SQ. FT. INCLUDES REPAIR\/REPLACE OCCUPIABLE ROOF. ROOF COVERING: OTHER. LOCATION: ROOF REPAIR. IL ROOFING CONTRACTOR LICENSE: 104007722.",
+    "answers":[
+      {
+        "permit_type":"PERMIT - EXPRESS PERMIT PROGRAM",
+        "work_category":"EXPRESS PERMIT PROGRAM"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"ROUGHING FIXTURE: DISHWASHER|SETTING FIXTURE: DISHWASHER|WATER SERVICE: EXTENSION TO CONNECTION|SETTING FIXTURE: ICE MAKER|SANITARY SEWER: INSIDE CONNECTION|ROUGHING FIXTURE: KITCHEN SINK|SETTING FIXTURE: KITCHEN SINK|ROUGHING FIXTURE: LAVATORY|SETTING FIXTURE: LAVATORY|ROUGHING FIXTURE: SHOWER|SETTING FIXTURE: SHOWER|SETTING FIXTURE: TOILET \/ WATER CLOSET",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"ROOF WATERPROOFING",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Commercial"
+      },
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Residential"
+      },
+      {
+        "permit_type":"BUILDING ROOFING",
+        "work_category":"Commercial"
+      },
+      {
+        "permit_type":"BUILDING ROOFING",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"SINGLE FAMILY RESIDENCE|WOOD\/LAMINATE\/TILE\/VINYL|KITCHEN REPAIR\/BATHROOM REPAIR\/LAUNDRY REPAIR\/CABINETS\/SOFFIT REPAIRS",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"A\/C  CENTRAL|CLOTHES WASHERS|DISH WASHER|DRYERS|EXHAUST \/ BATHROOM FAN|GARBAGE DISPOSAL|LIGHT SOCKET|ROUGH WIRING OUTLETS|PADDLE \/ CEILING FAN|RANGE|WATER HEATER \/ BOILER",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"ROUGHING FIXTURE: DISHWASHER|SETTING FIXTURE: DISHWASHER|ROUGHING FIXTURE: DISPOSAL|SETTING FIXTURE: DISPOSAL|ROUGHING FIXTURE: ELECTRIC WATER HEATER|SETTING FIXTURE: ELECTRIC WATER HEATER|ROUGHING FIXTURE: FLOOR DRAIN|ROUGHING FIXTURE: ICE MAKER|SETTING FIXTURE: ICE MAKER|SANITARY SEWER: INSIDE CONNECTION|ROUGHING FIXTURE: KITCHEN SINK|SETTING FIXTURE: KITCHEN SINK|ROUGHING FIXTURE: LAVATORY|SETTING FIXTURE: LAVATORY|RE-PIPING OR REPAIRS                |ROUGHING FIXTURE: TOILET \/ WATER CLOSET|SETTING FIXTURE: TOILET \/ WATER CLOSET|GREASE TRAP",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"CLOTHES WASHERS|DISH WASHER|DRYERS|EXHAUST \/ BATHROOM FAN|GARBAGE DISPOSAL|LIGHT SOCKET|ROUGH WIRING OUTLETS|RANGE|REFRIGERATORS DOMESTIC|WATER HEATER \/ BOILER",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"GARAGE OR ROLL-UP DOOR (NO ELECTRICAL)",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Residential"
+      },
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Residential"
+      },
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"METAL FENCE|TRELLIS\/PERGOLA - COMMERCIAL",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"SETTING FIXTURE: BATHTUB|RE-PIPING OR REPAIRS",
+    "answers":[
+      {
+        "permit_type":"PLUMBING",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"FLAT ROOF|NON-STRUCTURAL ROOF REPAIR \/ MAINTENANCE",
+    "answers":[
+      {
+        "permit_type":"BUILDING ROOFING",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"A\/C  CENTRAL|EXHAUST \/ BATHROOM FAN|LIGHT SOCKET|MOTOR|ROUGH WIRING OUTLETS|REFRIGERATORS DOMESTIC|SERVICE REPAIR|SUB-FEEDS|WATER HEATER \/ BOILER",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"COMBINATION POOL AND SPA|MOTOR|POOL OR SPA (SINGLE UNIT)",
+    "answers":[
+      {
+        "permit_type":"ADDITION AND REMODELING",
+        "work_category":"Residential"
+      },
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Residential"
+      },
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"KITCHEN REPAIR\/BATHROOM REPAIR\/LAUNDRY REPAIR\/CABINETS\/SOFFIT REPAIRS",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      },
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"ALL TYPES OF AIR CONDITIONER DRAINS|ROUGHING FIXTURE: DISHWASHER|SETTING FIXTURE: DISHWASHER|ROUGHING FIXTURE: DISPOSAL|SETTING FIXTURE: DISPOSAL|ROUGHING FIXTURE: ELECTRIC WATER HEATER|SETTING FIXTURE: ELECTRIC WATER HEATER|HOSE BIB                      |ROUGHING FIXTURE: ICE MAKER|SETTING FIXTURE: ICE MAKER|ROUGHING FIXTURE: KITCHEN SINK|SETTING FIXTURE: KITCHEN SINK|ROUGHING FIXTURE: LAUNDRY TRAY \/ WASHER|SETTING FIXTURE: LAUNDRY TRAY \/ WASHER|ROUGHING FIXTURE: LAVATORY|SETTING FIXTURE: LAVATORY|MISCELLANEOUS SIPHON-BREAKERS               |RESIDENTIAL BUILDING CONNECTION OUTSIDE   |ROOF DRAIN \/ ROUGH &AMP; INLET      |ROUGHING IN FOR ROOF DRAIN    |ROUGHING FIXTURE: SHOWER|SETTING FIXTURE: SHOWER|ROUGHING FIXTURE: TOILET \/ WATER CLOSET|SETTING FIXTURE: TOILET \/ WATER CLOSET|WATER SERVICE: WATER CONNECTION FROM METER|BACKFLOW UP TO 2\"\"",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"OWNER IDENTIFICATION SIGNS (ELECTRICAL): NEW DOUBLE FACED",
+    "answers":[
+      {
+        "permit_type":"SIGN",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"FURNACE \/ HEATING EQUIPMENT \/ POOL HEATER",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"SETTING FIXTURE: DISHWASHER|SETTING FIXTURE: DISPOSAL|SANITARY SEWER: INSIDE CONNECTION|SETTING FIXTURE: KITCHEN SINK|ROUGHING FIXTURE: SHOWER|SETTING FIXTURE: SHOWER",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"TREE RELOCATION|TREE REMOVAL|TREE PLANTING (ROW)|TREE REPLACEMENT PLANTING",
+    "answers":[
+      {
+        "permit_type":"DEMOLITION",
+        "work_category":"Commercial"
+      },
+      {
+        "permit_type":"ADDITION AND REMODELING",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"SETTING FIXTURE: KITCHEN SINK|SETTING FIXTURE: LAVATORY|ROUGHING FIXTURE: SHOWER|SETTING FIXTURE: SHOWER",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"SINGLE FAMILY RESIDENCE|TRELLIS\/PERGOLA - RESIDENTIAL|WATERPROOFING",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"RETAIL OF GOODS:SUPERMARKET\/CLOTHING\/FURNITURE\/BOOK STORE\/ART PRODUCTS|PROFESSIONAL OFFICE \/ BANK \/ FINANCIAL INSTITUTION",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"POOL \/ SPA \/ FOUNTAIN|PAVERS: DRIVEWAY \/ POOL DECK \/ OTHER|POOL DECK\/WOOD OR METAL DECK\/CONCRETE SLAB",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"POOL \/ SPA \/ FOUNTAIN",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Residential"
+      },
+      {
+        "permit_type":"ADDITION AND REMODELING",
+        "work_category":"Residential"
+      },
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Commercial"
+      },
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Residential"
+      },
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"GAS \/ DIESEL DISPENSER INSTALL",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Commercial"
+      },
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"APPLIANCE SET: BAR-B-Q &AMP; GRIDDLE |ROUGH OUTLET: BAR-B-Q|APPLIANCE SET: RANGE|ROUGH OUTLET: RANGE|APPLIANCE SET: POOL HEATER|ROUGH OUTLET: WATER HEATER \/ POOL HEATER|APPLIANCE SET: GAS GENERATOR |ROUGH OUTLET: GAS GENERATOR \/ FUTURE GAS LINE CONNECTION",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"FLAT ROOF",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Residential"
+      },
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Commercial"
+      },
+      {
+        "permit_type":"ADDITION AND REMODELING",
+        "work_category":"Residential"
+      },
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      },
+      {
+        "permit_type":"BUILDING ROOFING",
+        "work_category":"Residential"
+      },
+      {
+        "permit_type":"BUILDING ROOFING",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"A\/C  CENTRAL|CLOTHES WASHERS|DISH WASHER|DRYERS|EXHAUST \/ BATHROOM FAN|GARBAGE DISPOSAL|LIGHT SOCKET|NEW METER|ROUGH WIRING OUTLETS|RANGE|REFRIGERATORS DOMESTIC|NEW SERVICE|WATER HEATER \/ BOILER|SINGLE STATION (120 V) SMOKE DETECTOR (MULTI-FAMILY)",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Residential"
+      },
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"PHASED PERMIT-RAILINGS METAL\/GLASS",
+    "answers":[
+      {
+        "permit_type":"PHASED PERMIT",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"LIGHT SOCKET|ROUGH WIRING OUTLETS|PARTIAL DEMOLITION ELECTRICAL |SUB-FEEDS|TRANSFORMER",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"FILTER REPLACEMENT       |PIPING REPLACEMENT OR REPAIR  |PUMP REPLACEMENT",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"TRUSSES",
+    "answers":[
+      {
+        "permit_type":"ADDITION AND REMODELING",
+        "work_category":"Residential"
+      },
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Residential"
+      },
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Commercial"
+      },
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Residential"
+      },
+      {
+        "permit_type":"ADDITION AND REMODELING",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"BACKFLOW PREVENTER|NEW FIRE SPRINKLER SYSTEM|FIRE DEPARTMENT CONNECTION|STANDPIPE",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"LIGHTWEIGHT CONCRETE INSULATED - SHOP DRAWING",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"PAVING AND RESURFACING",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      },
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"ROUGHING FIXTURE: BATHTUB|SETTING FIXTURE: BATHTUB|SETTING FIXTURE: DISHWASHER|SETTING FIXTURE: DISPOSAL|ROUGHING FIXTURE: ELECTRIC WATER HEATER|SETTING FIXTURE: ELECTRIC WATER HEATER|WATER SERVICE: EXTENSION TO CONNECTION|SETTING FIXTURE: ICE MAKER|SANITARY SEWER: INSIDE CONNECTION|SETTING FIXTURE: KITCHEN SINK|SETTING FIXTURE: LAUNDRY TRAY \/ WASHER|ROUGHING FIXTURE: LAVATORY|SETTING FIXTURE: LAVATORY|ROUGHING FIXTURE: SHOWER|SETTING FIXTURE: SHOWER|ROUGHING FIXTURE: TOILET \/ WATER CLOSET|SETTING FIXTURE: TOILET \/ WATER CLOSET",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"SETTING FIXTURE: KITCHEN SINK|SETTING FIXTURE: LAVATORY|SETTING FIXTURE: TOILET \/ WATER CLOSET",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"A\/C  CENTRAL|EMPTY CONDUIT INSTALLATION|EXHAUST \/ BATHROOM FAN|FIXTURE HEADS|LIGHT SOCKET|ROUGH WIRING OUTLETS|OVENS|RANGE|REFRIGERATORS DOMESTIC|SUB-FEEDS|SWITCHBOARD\/CONTROL PANEL|WATER HEATER \/ BOILER",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"RE-PIPING OR REPAIRS                |CAP OFF: INTERIOR \/ PARTIAL DEMO",
+    "answers":[
+      {
+        "permit_type":"PLUMBING",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"RETAIL OF GOODS:SUPERMARKET\/CLOTHING\/FURNITURE\/BOOK STORE\/ART PRODUCTS|MULTI-FAMILY (RENTAL)|PARKING GARAGE-MULTIPLE FLOORS",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"LOW VOLTAGE COMPUTER \/ TV CABLE \/ PHONE TERMINAL|LOW VOLTAGE ENERGY MANAGEMENT SYSTEM|LOW VOLTAGE TV &AMP; RADIO DEVICES|LOW VOLTAGE SOUND \/ SPEAKER SYSTEM|LOW VOLTAGE SECURITY CAMERAS",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"DEMOLITION - TOTAL",
+    "answers":[
+      {
+        "permit_type":"DEMOLITION",
+        "work_category":"Residential"
+      },
+      {
+        "permit_type":"DEMOLITION",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"ROUGHING FIXTURE: MOP SINK|SETTING FIXTURE: MOP SINK|ROUGHING FIXTURE: DRINKING FOUNTAIN|SETTING FIXTURE: DRINKING FOUNTAIN|ROUGHING FIXTURE: ELECTRIC WATER HEATER|SETTING FIXTURE: ELECTRIC WATER HEATER|WATER SERVICE: EXTENSION TO CONNECTION|CAPPED OFF: FIXTURE|SANITARY SEWER: INSIDE CONNECTION|ROUGHING FIXTURE: LAVATORY|SETTING FIXTURE: LAVATORY|ROUGHING FIXTURE: TOILET \/ WATER CLOSET|SETTING FIXTURE: TOILET \/ WATER CLOSET",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"SINGLE FAMILY RESIDENCE|WINDOWS \/ DOORS \/ SKYLIGHT|CABANA\/POOL CABANA - RESIDENTIAL|GARAGE OR ROLL-UP DOOR (NO ELECTRICAL)",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"A\/C  CENTRAL|LIGHT SOCKET|ROUGH WIRING OUTLETS|OVENS|REFRIGERATORS COMMERCIAL|SUB-FEEDS|SWITCHBOARD\/CONTROL PANEL",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"LOW VOLTAGE DATA-COMM|TEMPORARY FOR CONSTRUCTION &LT;600 AMPS &AMP; 240V",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"FIXTURE HEADS|LIGHT SOCKET|MOTOR|MEDICAL EQUIPMENT OTHER|ROUGH WIRING OUTLETS|PARTIAL DEMOLITION ELECTRICAL |SUB-FEEDS|TRANSFORMER",
+    "answers":[
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"A\/C  CENTRAL|DISH WASHER|EXHAUST \/ BATHROOM FAN|FIXTURE HEADS|GARBAGE DISPOSAL|LIGHT SOCKET|NEW METER|ROUGH WIRING OUTLETS|PARTIAL DEMOLITION ELECTRICAL |RANGE|REFRIGERATORS DOMESTIC|NEW SERVICE|SERVICE REPAIR|SUB-FEEDS|SWITCHBOARD\/CONTROL PANEL|WATER HEATER \/ BOILER|SINGLE STATION (120 V) SMOKE DETECTOR (MULTI-FAMILY)",
+    "answers":[
+      {
+        "permit_type":"ADDITION AND REMODELING",
+        "work_category":"Commercial"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"ALL TYPES OF AIR CONDITIONER DRAINS|ROUGHING FIXTURE: BATHTUB|SETTING FIXTURE: BATHTUB|ROUGHING: RWL \/ STORM DRAIN|ROUGHING FIXTURE: DISHWASHER|SETTING FIXTURE: DISHWASHER|ROUGHING FIXTURE: DISPOSAL|SETTING FIXTURE: DISPOSAL|HOSE BIB                      |ROUGHING FIXTURE: ICE MAKER|SETTING FIXTURE: ICE MAKER|ROUGHING FIXTURE: KITCHEN SINK|SETTING FIXTURE: KITCHEN SINK|ROUGHING FIXTURE: LAUNDRY TRAY \/ WASHER|SETTING FIXTURE: LAUNDRY TRAY \/ WASHER|ROUGHING FIXTURE: LAVATORY|SETTING FIXTURE: LAVATORY|MISCELLANEOUS SIPHON-BREAKERS               |RESIDENTIAL BUILDING CONNECTION OUTSIDE   |ROOF DRAIN \/ ROUGH &AMP; INLET      |ROUGHING IN FOR ROOF DRAIN    |ROUGHING FIXTURE: SHOWER|SETTING FIXTURE: SHOWER|ROUGHING FIXTURE: TOILET \/ WATER CLOSET|SETTING FIXTURE: TOILET \/ WATER CLOSET|BACKFLOW UP TO 2\"\"|WATER SERVICE: WATER CONNECTION FROM METER",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"OPEN TERRACE",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Residential"
+      },
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Commercial"
+      },
+      {
+        "permit_type":"REMODELING\/REPAIRS",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"miami",
+    "description":"A\/C DRAIN|AC CENTRAL \/ HEATING SYSTEM|SHEET METAL WORK|WINDOW AC \/ HEATING UNIT|EXHAUST VENTILATION|FIBERGLASS DUCTWORK",
+    "answers":[
+      {
+        "permit_type":"NEW CONSTRUCTION",
+        "work_category":"Residential"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"REMODEL 3 BATHROOMS, NO CONVERSIONS, LIKE FOR LIKE REMODEL. REPLACE TOILETS, SINKS, SHOWERS, INSTALL NEW VENT FOR FURANCE WATER HEATER, WILL PULL SEPERATE TRADE PERMITS.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"REMOVE AND REPLACE APPROXIMATELY 150 SQFT IF (E) DAMAGED GARAGE FLOOR CONCRETE DUE TO CRACKING AND SETTLEMENT. NO STRUCTURAL CHANGES. INTERIOR WORK.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"VOLUNTARY RETROFIT EXISTING FRONT ENTRY STAIRS.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"apartments"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"ERECT NEW DECK INSTALL STUD AND PATIO DOOR AT REAR OF PROPERTY DUE TO THE FIRE DAMAGE",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"INTERIOR REMODEL WITHIN (E) BLDG. NEW ELECTRIC HEAT PUMP, ELECTRICAL, & PLUMBING, KITCHEN REMODEL, NEW BATHROOM, BEDROOM, STUDY, WALK-IN CLOSET. NEW SKYLIGHTS & WINDOWS, STRUCTURAL UPGRADES.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"UNIT 10: CLOSE THE EXISTING SKYLIGHT OPENING.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"apartments"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"INTERIOR REMODEL,RECONFIGURATION,LOWER LEVEL SQUARE FOOTAGE ADDITION,FOUNDATION & SEISMIC UPGRADE.SLAB OF(E)LOWER LEVEL 2-CAR TANDEM GARAGE TO BE LOWERED AND PARTIALLY CONVERTED TO INTERIOR LIVING SPACE WITH BEDROOM\/BATH,LIVING SPACE &KITCHENETTE.",
+    "answers":[
+      {
+        "permit_type":"additions alterations or repairs",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"ADDRESS NOV# 202659578 BY LEGALIZING THE EXISTING 8-FOOT TALL REAR YARD, PROPERTY LINE FENCE AND TO PERMIT THE FUTURE INSTALLATION OF A PRE FABRICATED, ALUMINUM-FRAMED, 8'X16'X 8'7\" PERGOLUX ARBOR STRUCTURE WITH GLASS WALLS ON 3 SIDES.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"AKA UNIT 18: UNIT 303, PRESSURE WASH DECK, APPLY SEALANT TO ALL TRANSITIONS, WATER TREAT DECK, REPAIR 3-5 DECK BOARDS FROM DRY ROT AS NEEEDED. LESS THAN 50% REPAIRS.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"apartments"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"REMODEL(E)RESTAURANT-REFURBISH EXISTING FINSIEHS,REPLACE SOME EQUIPMENT.REMOVE LOW PARTITION WALL,UPGRADE EXISINTING.ACCESSIBLE TOILETS WITH NEW FIXTURES,ACCESORIES & HARDWARE.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"food\/beverage hndlng"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"REPLACE EXISTING TUB WITH A WALK IN TUB, INSTALL NEW 20 AMP CIRCUIT FOR THE TUB OUTLET, DRYWALL PATCH",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"2 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"UNIT 3: REPLACE KITCHEN SINK AND COUNTERTOP.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"apartments"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"REPLACE\/RESTORE SHELF IN KIND. INSTALL 5\/8\" TYPE \"X\" GYPSUM BOARD ON GARAGE WALL AND CEILING 24' X18' GARAGE",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"2 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"15TH FL - DEMO ONLY PERMIT (INTERIOR) ACCESSIBILITY PER AB-017",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"office"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"ADD STATE ADU IN PROPOSED SINGLE FAMILY DWELLING PER ORD 95-17, REF PA #202003035977. NO CHANGE TO THE BUILDING ENVELOPE OR FRONT FACADE.",
+    "answers":[
+      {
+        "permit_type":"additions alterations or repairs",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"UNIT #:107; ADD NEW WALL AND DOOR BETWEEN LIVING AREA AND HALL WAY. CHANGE LIVING ROOM TO BEDROOM.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"apartments"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"UNIT 301-KITCHEN REMODEL-REPLACEMENT IN-KIND. REPLACE EXISTING CABINETS, COUNTERTOPS, BACKSPLASH, APPLIANCES, EXHAUST FAN, AND FLOORING. REPLACE DRYWALL AS NEEDED. NO STRUCTURAL OR LAYOUT CHANGES. NO RELOCATION OF PLUMBING, ELECTRIC, OR GAS WORK CONFINED TO PRIVATE UNIT.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"apartments"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"INSTALLATION OF EMERGENCY REPONDER RADIO COVERAGE SYSTEM (ERRCS) FOR PA 202411215452 & 202411215486.",
+    "answers":[
+      {
+        "permit_type":"additions alterations or repairs",
+        "work_category":""
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"REPLACE SHEETROCK, ROOF JOISTS, SUB ROOF PLYWOOD AND ROOF SHINGLES DUE TO DRY ROT AS NEEDED. ALL WORK IS IN KIND LOCATED AT REAR LIKE FOR REPLACE SHEETROCK, ROOF JOISTS, SUB ROOF PLYWOOD AND ROOF SHINGLES DUE TO DRY ROT AS NEEDED. ALL WORK IS IN KIND LOCATED AT REAR LIKE FOR LIKE.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"tourist hotel\/motel"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"REMOVAL OF INTERCONNECTING NON EGRESS STAIR AND STRUCTURAL SLAB INFILL BETWEEN FLOORS 4 AND 5. NORTH SUITE (SUITE 400) SCOPES INCLUDE DEMO OF NON STRUCTURAL PARTITIONS, CEILINGS, FINISHES, MEP. NEW PAINT AND GENERAL LIGHTING THROUGHOUT TO PREPARE SUITE FOR MARKETING. NO OCCUPANCY AT THE END OF THE",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"office"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"TO PARTIALLY COMPLY WITH NOV# 202544607: REPLACE KITCHEN CABINETS AND COUNTERTOP WITH (E) PLUMBING AND ELECTRICAL.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"INT. REMODEL OF A 4-STORY SFR INCLUDING THE ADDITION OF A RETRACTABLE AND A FIXED SKYLIGHT @ (E) ROOF; ALTERATION TO (E) WINDOW OPENINGS AND (N) WINDOWS IN PRIMARY BEDROOMS AND (N) WINDOWS IN (E) OPENINGS IN 3\/F & 4\/F FACING REAR YARD; (N) INTERIOR ELEVATOR CONNECTING ALL STORIES; KITCHEN REMODEL.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"IN-KIND REMODELING OF 1 BATHROOM(S) IN 1ST FL WITH 0 SHOWER PAN(S).",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"2 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"RENOVATION OF COMMON AREAS INCLUDING THE ADDITION OF A RESTROOM AND A LIFT AND CONSTRUCTION OF A PEDESTRIAN CONNECTION TO EXISTING DETACHED GARAGE. CREATION OF NEW PEDESTRIAN EXIT FROM THE GARAGE. RENOOF INTERIORS OF UNITS 1B AND 1C, INCLUDING REPLACEMENT WINDOWS.",
+    "answers":[
+      {
+        "permit_type":"additions alterations or repairs",
+        "work_category":"apartments"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"TO COMPLY W\/ NOV#202657651. LEGALIZE WALL BETWEEN HALLWAY & FRONT ROOM, KITCHEN CABINET WALL. RESTORE WALL BETWEEN KITCHEN & ROOM @REAR.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"apartments"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"EXPLORATORY DEMO ONLY OF SHEETROCK REPLACE IN KIND",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"2 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"TO COMPLY WITH COMPLAINT # 202663180. 1) REVISION TO BPA #202609037673 TO CHANGE PARTS OF BASEMENT TO 8'-6\" C.H. 2) UPDATE TO 202609037673 ON DETAIL 1\/S4 SHOW NEIGHBOR'S FOOTING.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"UNIT 2C: DEMOLISH 5'X1' AREA OF SHEETROCK IN THE HALLWAY, ELECTRICAL WORK TO BE DONE. PATCH AND PAINT AFTER ELECTRICAL IS DONE.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"apartments"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"1\/F: ADD 1 BEDROOM AND 1.5 BATH; OFFICE HORIZONTAL ADDITION AT REAR. 2\/F: REMODEL KITCHEN AND BATH,ADD 1 BATH, INTERIOR STAIRS AND DECK AT REAR. REPLACE WINDOW AT FRONT WITH EXISTING OPENING",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"LEGALIZE EXISTING METAL VERTICAL ROLLING GATE - INSTALLED PRIOR TO AUGUST 2023. GATE = 14.8'W X 10', NO MOTOR.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"retail sales"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"TUB TO SHOWER CONVERSION, FOOTPRINT & DRAIN PLACEMENT REMAIN THE SAME.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"REMOVE AND REPLACE APPROX 60 SQ FT OF TILE DECK AT REAR OF BUILDING. REMOVE AND REPLACE WATERPROOF MEMBRANE AT DECK AT REAR OF BUILDING. NO STRUCTURAL WORK INVOLVED. NOT VISIBLE FROM STREET.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"REPLACEMENT OF 14 WINDOWS IN KIND, AND 3 DOORS IN KIND. PATCH STUCCO AROUND NEW WINDOWS AND DOORS. REPLACE SIDING IN KIND (RIGHT SIDE). NOTHING VISIBLE FROM STREET. DRYROT REPAIR AS NEEDED FOR SCOPE OF WORK.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"BASEMENT: WALL REPAIR. WALL IS A CONDUIT ENCASEMENT COMPONENT. NO ALTERATION TO STRUCTURAL WALL.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"apartments"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"L: 29 - FIRE SPRINKLERS AS-BUILT FOR BPA: 202602115781 - PER INSPECTOR REQUEST.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"office"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"HORIZONTAL ADDITION. REPAIR PARTIAL FIRE DAMAGED ROOF FRAMING ABOVE LIVING ROOM. REMODEL\/RECONFIGURE (E) LAYOUT. REPLACE\/ALTER (E) WINDOWS AT FRONT\/REAR. REPLACE & ADD SKYLIGHTS ON 2\/F. REPLACE GARAGE DOOR. RELCOATE WATER HEATER\/FURNACE. ADD WASHER\/DRYER.",
+    "answers":[
+      {
+        "permit_type":"additions alterations or repairs",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"INSTALL STAINLESS STEEL LINER IN FIRE PLACE.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"INSTALL STAIRLIFT ON (E) OUTDOOR STAIRWAY, RAIL WILL BE ANCHORED TO STAIRS, NO STRUCTURAL ALTERATION NEEDED",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"2 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"UNIT 2: RESPONSE TO DBI INSPECTOR REQUEST REPAIR & REPLACE DECAYED WALL-NOTVISIBLE FROM THE STREET. REF. PERMIT #202606123131",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"apartments"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"LESS THAN 50% REPAIR AT THE FRONT: REMOVE (E) TERRAZO AND BRICK STAIRS TO FIX EXISTING DAMAGED. WATERPROOF MEMBRANE AND REPLACE WITH GRACE WATERPROOF MEMBRANE. REPAIR ANY DRY ROTTED SPOTS ON THE PLYWOOD AND LANDINGS. NEW STAIRS REPLACE WITH SPLIT RED BRICKS. NO TERRAZZO BACK.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"apartments"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"UNIT 203: DEMO 3'X1' SHEETROCK IN HALLWAY ENTRANCE OF UNIT. NO FRAME INVOLVED. PATCH AND PAINT AFTERWARDS. ELECTRICAL WORK TO BE DONE.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"apartments"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"DEMO OF DAMAGED WALLS AND CEILINGS AFTER WATER DAMAGE FROM THE 5TH FLOOR. ALL INTERIOR WORK.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"apartments"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"REPAIR DRY ROT ON REAR ROOF DECK AND REPLACE ROTTEN GUARD RAIL. ALL WORK AT REAR OF HOUSE NOT VISIBLE FROM THE STREET. LESS THAN 50%. IN-KIND",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"3\/F: DEMOLITION OF (E) NON-LOAD BEARING INTERIOR PARTITIONS. AB-017.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"office"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"CONVERT BASEMENT PARKING TO LOADING ZONES ONLY; ELECTRIFICATION OF BLDG HEATING & WATER HEATING SYSTEMS; UPGRADING LIGHTS TO LED; CONVERT 3-UNITS TO MOBILITY; 2-UNITS TO HVI; PLAYGROUND REPLACEMENT 1\/F; SELECTIVE GLAZING; ACCESSIBILITY UPGRADE TO COMM ROMM @ 9\/F LOUNGE; ROOFING REPLACMENT; BLDG SIGN",
+    "answers":[
+      {
+        "permit_type":"additions alterations or repairs",
+        "work_category":"apartments"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"CONVERT (E) KITCHEN INTO BEDROOM, ADD ONE BATH, RELOCATE LAUNDRY AND KITCHEN. RECONFIGURE (E) BATH. LAYOUT INSTALL NEW FURNACE AND TANKLESS WATER HEATER. UPGRADE ELEC SERVICES TO 100AMP. NO STRUCTURAL ALTERATIONS.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"UNIT 107: DEMOLISH A 5FT X 1FT AREA OF SHEETROCK IN THE INTERIOR HALLWAY. ELECTRICAL WORK TO BE PERFORMED UNDER ELECTRICAL PERMIT NO. ELEC-26-223. AFTER ELECTRICAL WORK IS COMPLETE, PATCH AND PAINT IN KIND.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"apartments"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"TERMITE REPORT #2160549: #6A - IN KIND INT. FLOOR FRAMING DRY ROT REPAIRS; ITEM 6B - IN KIND STUCCO DRY ROT REPAIRS; TERMITE REPORT #260651: #6G - INSTALL NEW FOUNDATION CAP. ALSO INCLUDES THE TEMPORARY REMOVAL AND REPLACEMENT IN KIND OF AN EXTERIOR, WOOD STAIRWAY AT THE SOUTH EAST BUILDING CORNER.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"1 family dwelling"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"TO RENEW 200806164548",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"tourist hotel\/motel"
+      }
+    ]
+  },
+  {
+    "city":"san_francisco",
+    "description":"ADMINISTRATIVE PERMIT: PERMIT TO VERIFY UNIT COUNT OF BUILDING. THERE ARE A TOTAL OF 14 UNITS AND 1 MANAGERS UNIT.",
+    "answers":[
+      {
+        "permit_type":"otc alterations permit",
+        "work_category":"apartments"
+      }
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+city,description,permit_type,work_category
+miami,"replacing my old AC at my house, about $8k",MECHANICAL,Residential
+austin,swapping out my water heater for a new one,Plumbing Permit,Change Out
+chicago,redoing my kitchen,PERMIT - RENOVATION/ALTERATION,
+orlando,new roof on my house,Building Permit,Roof
+san_francisco,remodeling the bathroom in my house,otc alterations permit,1 family dwelling
+austin,replacing the AC unit at my house,Mechanical Permit,Change Out
+austin,"adding a bedroom onto the back of my house, about $60k",Building Permit,Addition
+austin,upgrading my electrical panel to 200 amps,Electrical Permit,Upgrade
+austin,building a new house on my empty lot,Building Permit,New
+austin,building a new house on my empty lot,Electrical Permit,New
+austin,building a new house on my empty lot,Mechanical Permit,New
+austin,building a new house on my empty lot,Plumbing Permit,New
+austin,fixing a leaking pipe under my slab,Plumbing Permit,Repair
+austin,pouring a new driveway,Driveway / Sidewalks,New
+austin,installing a sprinkler system in my yard,Plumbing Permit,Irrigation
+austin,tearing down my old garage,Building Permit,Demolition
+austin,"redoing my kitchen, about $40k",Building Permit,Remodel
+chicago,replacing the roof on my house,PERMIT - EXPRESS PERMIT PROGRAM,EXPRESS PERMIT PROGRAM
+chicago,swapping my old furnace for a new one,PERMIT - EXPRESS PERMIT PROGRAM,EXPRESS PERMIT PROGRAM
+chicago,fixing my back porch,PERMIT - EXPRESS PERMIT PROGRAM,EXPRESS PERMIT PROGRAM
+chicago,"gut rehab of my two flat, about $150k",PERMIT - RENOVATION/ALTERATION,
+chicago,building a new single family home,PERMIT - NEW CONSTRUCTION,
+chicago,tearing down my garage,PERMIT - WRECKING/DEMOLITION,DEMOLITION PERMIT
+chicago,hanging a sign over my coffee shop,PERMIT - SIGNS,SIGN PERMIT
+chicago,putting in a wheelchair lift at my building,PERMIT - ELEVATOR EQUIPMENT,CONVEYANCE DEVICE PERMIT
+chicago,finishing my basement into a rec room,PERMIT - RENOVATION/ALTERATION,
+miami,new roof on my house after the storm,BUILDING ROOFING,Residential
+miami,fixing some stuff in my bathroom,REMODELING/REPAIRS,
+miami,"redoing the floors and walls at my restaurant, about $25k",REMODELING/REPAIRS,Commercial
+miami,adding a second floor to my house,ADDITION AND REMODELING,Residential
+miami,rewiring my whole house,ELECTRICAL,Residential
+miami,putting a sign up for my shop,SIGN,Commercial
+miami,cutting down a big tree in my front yard,TREE PERMIT,Residential
+miami,hooking up a gas line for a new stove in my house,PLUMBING GAS,Residential
+miami,kitchen remodel with new outlets in my condo,REMODELING/REPAIRS,Residential
+miami,kitchen remodel with new outlets in my condo,ELECTRICAL,Residential
+orlando,putting a pool in my backyard,Building Permit,Pool
+orlando,new fence around my yard,Building Permit,Fence
+orlando,"solar panels on my roof, about $20k",Building Permit,Solar
+orlando,"solar panels on my roof, about $20k",Electrical,Solar
+orlando,installing an EV charger in my garage,Electrical,EVCS
+orlando,tearing down an old shed,Demolition Permit,
+orlando,connecting my house to the city sewer,Plumbing,Sewer
+orlando,adding a propane tank for my generator,GAS,Propane
+orlando,building a new house on my lot,Building Permit,New
+orlando,adding a room onto my house,Building Permit,Addition
+orlando,rewiring the outlets in my house,Electrical,Alt
+san_francisco,replacing the windows in my apartment building,otc alterations permit,apartments
+san_francisco,"adding a bedroom and bath to my house, about $200k",additions alterations or repairs,1 family dwelling
+san_francisco,building a new house on my lot,new construction wood frame,
+san_francisco,building a new house on my lot,new construction,
+san_francisco,hanging a sign for my restaurant,sign - erect,food/beverage hndlng
+san_francisco,tearing down my house,demolitions,1 family dwelling
+san_francisco,remodeling the kitchen in my two-unit building,otc alterations permit,2 family dwelling
+san_francisco,fixing up my hair salon,otc alterations permit,barber/beauty salon
+san_francisco,redoing the office space we rent downtown,otc alterations permit,office
+san_francisco,fixing dry rot on my back stairs,otc alterations permit,
