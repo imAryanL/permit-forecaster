@@ -2,10 +2,12 @@ city,description,permit_type,work_category
 miami,"replacing my old AC at my house, about $8k",MECHANICAL,Residential
 austin,swapping out my water heater for a new one,Plumbing Permit,Change Out
 chicago,redoing my kitchen,PERMIT - RENOVATION/ALTERATION,
+chicago,redoing my kitchen,PERMIT - EXPRESS PERMIT PROGRAM,EXPRESS PERMIT PROGRAM
 orlando,new roof on my house,Building Permit,Roof
 san_francisco,remodeling the bathroom in my house,otc alterations permit,1 family dwelling
 austin,replacing the AC unit at my house,Mechanical Permit,Change Out
 austin,"adding a bedroom onto the back of my house, about $60k",Building Permit,Addition
+austin,"adding a bedroom onto the back of my house, about $60k",Building Permit,Addition and Remodel
 austin,upgrading my electrical panel to 200 amps,Electrical Permit,Upgrade
 austin,building a new house on my empty lot,Building Permit,New
 austin,building a new house on my empty lot,Electrical Permit,New
@@ -16,15 +18,18 @@ austin,pouring a new driveway,Driveway / Sidewalks,New
 austin,installing a sprinkler system in my yard,Plumbing Permit,Irrigation
 austin,tearing down my old garage,Building Permit,Demolition
 austin,"redoing my kitchen, about $40k",Building Permit,Remodel
+austin,"redoing my kitchen, about $40k",Building Permit,Addition and Remodel
 chicago,replacing the roof on my house,PERMIT - EXPRESS PERMIT PROGRAM,EXPRESS PERMIT PROGRAM
 chicago,swapping my old furnace for a new one,PERMIT - EXPRESS PERMIT PROGRAM,EXPRESS PERMIT PROGRAM
 chicago,fixing my back porch,PERMIT - EXPRESS PERMIT PROGRAM,EXPRESS PERMIT PROGRAM
+chicago,fixing my back porch,PERMIT - RENOVATION/ALTERATION,
 chicago,"gut rehab of my two flat, about $150k",PERMIT - RENOVATION/ALTERATION,
 chicago,building a new single family home,PERMIT - NEW CONSTRUCTION,
 chicago,tearing down my garage,PERMIT - WRECKING/DEMOLITION,DEMOLITION PERMIT
 chicago,hanging a sign over my coffee shop,PERMIT - SIGNS,SIGN PERMIT
 chicago,putting in a wheelchair lift at my building,PERMIT - ELEVATOR EQUIPMENT,CONVEYANCE DEVICE PERMIT
 chicago,finishing my basement into a rec room,PERMIT - RENOVATION/ALTERATION,
+chicago,finishing my basement into a rec room,PERMIT - EXPRESS PERMIT PROGRAM,EXPRESS PERMIT PROGRAM
 miami,new roof on my house after the storm,BUILDING ROOFING,Residential
 miami,fixing some stuff in my bathroom,REMODELING/REPAIRS,
 miami,"redoing the floors and walls at my restaurant, about $25k",REMODELING/REPAIRS,Commercial
@@ -33,6 +38,7 @@ miami,rewiring my whole house,ELECTRICAL,Residential
 miami,putting a sign up for my shop,SIGN,Commercial
 miami,cutting down a big tree in my front yard,TREE PERMIT,Residential
 miami,hooking up a gas line for a new stove in my house,PLUMBING GAS,Residential
+miami,hooking up a gas line for a new stove in my house,PLUMBING,Residential
 miami,kitchen remodel with new outlets in my condo,REMODELING/REPAIRS,Residential
 miami,kitchen remodel with new outlets in my condo,ELECTRICAL,Residential
 orlando,putting a pool in my backyard,Building Permit,Pool

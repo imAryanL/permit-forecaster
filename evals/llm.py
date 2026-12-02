@@ -1,0 +1,71 @@
+import anthropic
+from dotenv import load_dotenv
+from pydantic import BaseModel
+import joblib
+
+
+choices = joblib.load("models/choices.joblib")
+load_dotenv()
+client = anthropic.Anthropic()
+
+
+# the shape of every answer
+class PermitGuess(BaseModel):
+    permit_type: str
+    work_category: str | None  # None means "not sure"
+    cost: float | None  # None when the user didn't say a cost
+
+
+def choices_text(city):
+    lines = []
+    for permit_type, categories in choices[city].items():
+        names = [category or "(no category)" for category in categories]
+        lines.append(f"- {permit_type}: {', '.join(names)}")
+    return "\n".join(lines)
+
+
+def guess(city, description):
+    instructions = f"""You help a homeowner find the right building permit in {city}.
+Pick exactly ONE permit type and at most ONE of its work categories from this list, copied exactly:
+
+{choices_text(city)}
+
+Rules:
+- If the description doesn't make the work category clear, set work_category to null.
+- If the permit type shows (no category), set work_category to null.
+- Set cost to the dollar amount if one is given, otherwise null."""
+
+    response = client.messages.parse(
+        model="claude-haiku-5-5",
+        max_tokens=2000,
+        output_config={"effort": "low"},
+        output_format=PermitGuess,
+        system=instructions,
+        messages=[{"role": "user", "content": description}],
+    )
+    return check(city, response.parsed_output)
+
+
+# how often the check had to step in (printed after an exam)
+off_list = {"type": 0, "category": 0}
+
+
+def check(city, answer):
+    # "on the list" doesn't mean "right", but anything off the list is surely wrong
+    if answer.permit_type not in choices[city]:
+        off_list["type"] += 1
+        # the site would show the normal questions instead
+        return PermitGuess(permit_type="", work_category=None, cost=answer.cost)
+
+    categories = choices[city][answer.permit_type]
+    if answer.work_category in ("", "(no category)"):
+        answer.work_category = None
+    if answer.work_category is not None and answer.work_category not in categories:
+        off_list["category"] += 1
+        answer.work_category = None  # keep the type, the site asks the category
+
+    return answer
+
+
+if __name__ == "__main__":
+    print(guess("austin", "replacing my old AC, about $8k"))
