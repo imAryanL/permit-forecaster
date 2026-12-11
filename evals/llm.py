@@ -2,6 +2,7 @@ import anthropic
 from dotenv import load_dotenv
 from pydantic import BaseModel
 import joblib
+from rag import notes_text
 
 
 choices = joblib.load("models/choices.joblib")
@@ -24,11 +25,19 @@ def choices_text(city):
     return "\n".join(lines)
 
 
-def guess(city, description):
+def guess(city, description, use_notes=True):
+    notes = "(none)"
+    if use_notes:
+        notes = notes_text(city, description)
+
     instructions = f"""You help a homeowner find the right building permit in {city}.
 Pick exactly ONE permit type and at most ONE of its work categories from this list, copied exactly:
 
 {choices_text(city)}
+
+Here are similar past permits from {city}. Use them as hints, they can be wrong:
+
+{notes}
 
 Rules:
 - If the description doesn't make the work category clear, set work_category to null.

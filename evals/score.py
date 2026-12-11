@@ -142,17 +142,38 @@ def llm(city, description):
     from llm import guess
 
     try:
-        answer = guess(city, description)
+        answer = guess(city, description, use_notes=False)
     except Exception as error:  # an API error counts as a miss, but say so
         print(f"LLM error on {city}: {error}")
         return None, None
     return answer.permit_type, answer.work_category
 
 
+
+# Guess 4: the LLM plus notes (evals/rag.py): the 5 most similar older permits go in the prompt.
+def llm_rag(city, description):
+    from llm import guess
+
+    try:
+        answer = guess(city, description, use_notes=True)
+    except Exception as error:
+        print(f"LLM + RAG error on {city}: {error}")
+        return None, None
+    return answer.permit_type, answer.work_category
+
+
+
+
 if __name__ == "__main__":
+    from llm import off_list
+
     score(most_common, "most common answer")
     score(keyword_search, "keyword search")
-    score(llm, "LLM (Claude Haiku)")
 
-    from llm import off_list
+    score(llm, "LLM (Claude Haiku)")
     print(f"\nLLM answers off the site's list: {off_list}")
+
+    off_list["type"] = 0
+    off_list["category"] = 0
+    score(llm_rag, "LLM + RAG (Claude Haiku + 5 similar permits)")
+    print(f"\nLLM + RAG answers off the site's list: {off_list}")
