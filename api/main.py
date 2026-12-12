@@ -4,18 +4,27 @@ import joblib
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from ml.forecast import forecast, permit_type_lists
+from pydantic import BaseModel, Field
+from evals.llm import guess
 
 # the choices the web page offers (made by ml/choices.py)
 choices = joblib.load("models/choices.joblib")
+# Miami's description pick lists (the other cities have none)
 descriptions = joblib.load("models/descriptions.joblib")
 
+# the server itself
 app = FastAPI()
+
+# lets the website (a different address, port 3000) call this server from the browser
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://localhost:3000"],
-    allow_methods=["GET"],
+    allow_methods=["GET", "POST"],
+    allow_headers=["Content-Type"],  # so the browser can send JSON to /describe
 )
 
+
+# quick check that the server is up
 @app.get("/")
 def hello():
     return {"message": "permit forecaster is running"}
@@ -24,6 +33,7 @@ def hello():
 # reasons this forecast is rougher than usual, shown under the result
 def get_notes(city, permit_type, work_category, cost, description):
     notes = []
+    # how many past permits match, and how expensive they get
     facts = choices[city].get(permit_type, {}).get(work_category or "")
 
     if facts and facts["permits"] < 100:
@@ -38,11 +48,12 @@ def get_notes(city, permit_type, work_category, cost, description):
     return notes
 
 
+# the main one: the ML model predicts the wait (typical, slow, very slow) from the answers
 @app.get("/forecast")
 def get_forecast(
     city: str,
     permit_type: str,
-    cost: float | None = Query(default=None, gt=0),
+    cost: float | None = Query(default=None, gt=0),  # optional, must be above 0
     work_category: str | None = None,
     description: str | None = None,
 ):
@@ -54,6 +65,7 @@ def get_forecast(
     return result
 
 
+# the permit type buttons for a city
 @app.get("/permit-types")
 def get_permit_types(city: str):
     city = city.lower()
@@ -62,6 +74,7 @@ def get_permit_types(city: str):
     return list(choices[city])
 
 
+# the work category buttons for a permit type
 @app.get("/work-categories")
 def get_work_categories(city: str, permit_type: str):
     city = city.lower()
@@ -73,7 +86,30 @@ def get_work_categories(city: str, permit_type: str):
     return [category for category in choices[city][permit_type] if category != ""]
 
 
+# the description pick list for a permit type
 @app.get("/descriptions")
 def get_descriptions(city: str, permit_type: str):
     # only Miami has a list, every other city gets an empty one
     return descriptions.get(city.lower(), {}).get(permit_type, [])
+
+
+# what the website sends when someone types out their job
+class DescribeRequest(BaseModel):
+    city: str
+    text: str = Field(min_length=3, max_length=200)  # short jobs only, keeps each LLM call cheap
+
+
+# "Describe your job": the LLM (with RAG) turns typed text into the site's answers.
+# It only picks from the site's choices; it never predicts days.
+@app.post("/describe")
+def describe(request: DescribeRequest):
+    city = request.city.lower()
+    if city not in choices:
+        raise HTTPException(status_code=400, detail=f"Unknown city: {city}")
+    # returns permit_type, work_category, cost ("" or null means "ask the normal question")
+    try:
+        return guess(city, request.text)
+    except Exception as error:
+        # LLM down or broken: answer "not sure" on everything, so the site shows the normal questions
+        print(f"describe failed: {error}")
+        return {"permit_type": "", "work_category": None, "cost": None}

@@ -139,7 +139,7 @@ def keyword_search(city, description):
 
 # Guess 3: the LLM (evals/llm.py). It sees the description and the city's choices, never the answers.
 def llm(city, description):
-    from llm import guess
+    from evals.llm import guess
 
     try:
         answer = guess(city, description, use_notes=False)
@@ -152,7 +152,7 @@ def llm(city, description):
 
 # Guess 4: the LLM plus notes (evals/rag.py): the 5 most similar older permits go in the prompt.
 def llm_rag(city, description):
-    from llm import guess
+    from evals.llm import guess
 
     try:
         answer = guess(city, description, use_notes=True)

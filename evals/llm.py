@@ -2,12 +2,12 @@ import anthropic
 from dotenv import load_dotenv
 from pydantic import BaseModel
 import joblib
-from rag import notes_text
-
+from evals.rag import notes_text
 
 choices = joblib.load("models/choices.joblib")
 load_dotenv()
-client = anthropic.Anthropic()
+# give up after 10 seconds and try once more, then the site falls back to the normal questions
+client = anthropic.Anthropic(timeout=10, max_retries=1)
 
 
 # the shape of every answer
