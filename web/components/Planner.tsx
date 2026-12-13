@@ -5,11 +5,11 @@
 import { useEffect, useRef, useState } from "react";
 import BrickWall from "@/components/BrickWall";
 import Permit from "@/components/Permit";
-import { ChoiceQuestion, CostQuestion, DateQuestion } from "@/components/Questions";
+import { ChoiceQuestion, CostQuestion, DateQuestion, DescribeQuestion, mainButton } from "@/components/Questions";
 import Result from "@/components/Result";
 import { formatDate, toDate, todayText } from "@/lib/dates";
 import { categoryQuestions, cities, cityName, cleanLabel, descriptionLabel, money } from "@/lib/labels";
-import { Answers, Days, Step } from "@/lib/types";
+import { Answers, Days, Guess, Screen, Step } from "@/lib/types";
 
 // Where the Python API runs. On our own computer it's port 8000.
 const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
@@ -32,6 +32,17 @@ async function getJson(path: string) {
   return response.json();
 }
 
+// Sends data to the API (like the typed job description) and gives back its answer.
+async function postJson(path: string, data: object) {
+  const response = await fetch(API_URL + path, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(data),
+  });
+  if (!response.ok) throw new Error("Request failed");
+  return response.json();
+}
+
 // The questions to ask. Two of them are sometimes left out.
 function getSteps(answers: Answers, categories: string[], descriptions: string[]) {
   const steps: Step[] = ["city", "permitType"];
@@ -50,7 +61,7 @@ export default function Planner() {
   // the finished questions. A skipped question is done too, even though its answer is empty
   const [done, setDone] = useState<Step[]>([]);
   // the question on screen right now, or the result
-  const [step, setStep] = useState<Step | "result">("city");
+  const [step, setStep] = useState<Screen>("city");
   // the kinds of work for the chosen city, from the API
   const [permitTypes, setPermitTypes] = useState<string[]>([]);
   // the categories for the chosen kind of work, from the API
@@ -138,6 +149,8 @@ export default function Planner() {
       setCategories(newCategories);
       setDescriptions(newDescriptions);
       await moveOn(newAnswers, newDone, newCategories, newDescriptions);
+      // a new city: offer the "describe your job" shortcut before the questions
+      if (name === "city" && value !== answers.city) setStep("describe");
     } catch {
       // the API failed, so stay on this question and show a message
       setError("brickpermit couldn't reach its server. Check your connection and try that again.");
@@ -146,8 +159,69 @@ export default function Planner() {
     setLoading(false);
   }
 
+  // the answers the AI can fill in
+  const guessable: Step[] = ["permitType", "category", "cost", "description"];
+
+  // Clears any earlier AI guess and goes to the normal questions.
+  // Used by "Skip and pick from a list", and when the AI can't tell or has trouble.
+  function askQuestions() {
+    setAnswers({ ...answers, permitType: "", category: "", cost: "", description: "" });
+    setDone(done.filter((s) => !guessable.includes(s)));
+    setCategories([]);
+    setDescriptions([]);
+    setStep("permitType");
+  }
+
+  // Runs when the user types their job. The AI fills in what it can tell, and the rest gets asked later.
+  // Example: describeJob("replacing my old AC, about $8k")
+  async function describeJob(text: string) {
+    setLoading(true);
+    setError("");
+
+    try {
+      const guess: Guess = await postJson("/describe", { city: answers.city, text });
+
+      if (!guess.permit_type) {
+        // the AI couldn't tell the kind of work, so ask the normal questions
+        askQuestions();
+      } else {
+        // load the choices for that kind of work, same as picking it by hand
+        const params = new URLSearchParams({ city: answers.city, permit_type: guess.permit_type });
+        const newCategories: string[] = await getJson(`/work-categories?${params}`);
+        const newDescriptions: string[] = await getJson(`/descriptions?${params}`);
+        // the AI's category, or the only one there is
+        const category = guess.work_category ?? (newCategories.length === 1 ? newCategories[0] : "");
+
+        const newAnswers = {
+          ...answers,
+          permitType: guess.permit_type,
+          category,
+          cost: guess.cost ? String(guess.cost) : "",
+          description: "",
+        };
+
+        // lay a brick for each answer the AI filled in. The empty ones get asked after "Looks right"
+        const newDone = done.filter((s) => !guessable.includes(s));
+        newDone.push("permitType");
+        if (newAnswers.category) newDone.push("category");
+        if (newAnswers.cost) newDone.push("cost");
+
+        setCategories(newCategories);
+        setDescriptions(newDescriptions);
+        setAnswers(newAnswers);
+        setDone(newDone);
+        setStep("confirm");
+      }
+    } catch {
+      // the AI or server had trouble. Typing is only a shortcut, so just ask the questions
+      askQuestions();
+    }
+
+    setLoading(false);
+  }
+
   // Goes to an earlier question. Used by the Back button and the bricks.
-  function goBack(name: Step) {
+  function goBack(name: Screen) {
     setDays(null);
     setError("");
     setStep(name);
@@ -166,6 +240,8 @@ export default function Planner() {
   // the heading of each question
   const titles = {
     city: "Where is the job?",
+    describe: "Tell us about the job",
+    confirm: "Here's what we understood",
     permitType: `What are you doing in ${cityName(answers.city)}?`,
     category: categoryQuestions[answers.city],
     cost: "About how much will it cost?",
@@ -188,7 +264,11 @@ export default function Planner() {
 
   // the question before this one, or undefined on the first question
   const steps = getSteps(answers, categories, descriptions);
-  const previousStep = step === "result" ? steps[steps.length - 1] : steps[steps.indexOf(step) - 1];
+  let previousStep: Screen | undefined;
+  if (step === "result") previousStep = steps[steps.length - 1];
+  else if (step === "describe") previousStep = "city";
+  else if (step === "confirm") previousStep = "describe";
+  else previousStep = steps[steps.indexOf(step) - 1];
 
   // one brick per question, and whether it's laid yet
   const bricks = steps.map((s) => ({
@@ -223,6 +303,42 @@ export default function Planner() {
               disabled={loading}
               onAnswer={(value) => saveAnswer("city", value)}
             />
+          )}
+
+          {step === "describe" && (
+            <DescribeQuestion
+              disabled={loading}
+              onAnswer={describeJob}
+              onSkip={askQuestions}
+            />
+          )}
+
+          {step === "confirm" && (
+            <>
+              <ul className="space-y-2 text-xl">
+                <li>
+                  Permit: <strong>{brickLabels.permitType}</strong>
+                </li>
+                {answers.category && (
+                  <li>
+                    Details: <strong>{brickLabels.category}</strong>
+                  </li>
+                )}
+                {answers.cost && (
+                  <li>
+                    Cost: <strong>{brickLabels.cost}</strong>
+                  </li>
+                )}
+              </ul>
+              <p className="mt-4 text-muted">Click any brick below to change it. We&apos;ll ask anything we couldn&apos;t tell.</p>
+              <button
+                disabled={loading}
+                onClick={() => moveOn(answers, done, categories, descriptions)}
+                className={`${mainButton} mt-6`}
+              >
+                Looks right
+              </button>
+            </>
           )}
 
           {step === "permitType" && (

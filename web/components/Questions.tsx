@@ -149,6 +149,40 @@ export function DateQuestion({
   );
 }
 
+// Type the job in your own words. The AI fills in the answers it can tell.
+// 3 to 200 characters, the same limits as the server.
+export function DescribeQuestion({ disabled, onAnswer, onSkip }: Omit<InputProps, "saved"> & { onSkip: () => void }) {
+  const [text, setText] = useState("");
+
+  return (
+    <form
+      onSubmit={(e) => {
+        e.preventDefault();
+        onAnswer(text.trim());
+      }}
+    >
+      <textarea
+        value={text}
+        onChange={(e) => setText(e.target.value)}
+        maxLength={200}
+        rows={3}
+        placeholder="Replacing my old AC, about $8k"
+        aria-label="Describe your job"
+        className={`${textBox} resize-none`}
+      />
+      <p className="mt-2 text-sm text-muted">
+        An AI reads this to fill in the form. Don&apos;t include names or addresses.
+      </p>
+      <Buttons
+        disabled={disabled || text.trim().length < 3}
+        skipDisabled={disabled}
+        onSkip={onSkip}
+        skipText="Skip and pick from a list"
+      />
+    </form>
+  );
+}
+
 function Buttons({
   disabled,
   skipDisabled,

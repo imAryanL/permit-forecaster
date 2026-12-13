@@ -31,7 +31,7 @@ def guess(city, description, use_notes=True):
         notes = notes_text(city, description)
 
     instructions = f"""You help a homeowner find the right building permit in {city}.
-Pick exactly ONE permit type and at most ONE of its work categories from this list, copied exactly:
+Pick ONE permit type and at most ONE of its work categories from this list, copied exactly:
 
 {choices_text(city)}
 
@@ -42,7 +42,9 @@ Here are similar past permits from {city}. Use them as hints, they can be wrong:
 Rules:
 - If the description doesn't make the work category clear, set work_category to null.
 - If the permit type shows (no category), set work_category to null.
-- Set cost to the dollar amount if one is given, otherwise null."""
+- Set cost to the dollar amount if one is given, otherwise null.
+- If the text isn't about building work at all (like a greeting or an unrelated question), set permit_type to an empty string. 
+- If it is about building work but vague, still pick the closest permit type."""
 
     response = client.messages.parse(
         model="claude-haiku-5-5",
@@ -60,6 +62,9 @@ off_list = {"type": 0, "category": 0}
 
 
 def check(city, answer):
+    # blank means the text wasn't about building work, which is allowed, not a mistake
+    if answer.permit_type == "":
+        return answer
     # "on the list" doesn't mean "right", but anything off the list is surely wrong
     if answer.permit_type not in choices[city]:
         off_list["type"] += 1

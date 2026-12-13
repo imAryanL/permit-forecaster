@@ -1,6 +1,6 @@
 // This file shows the brick wall: one brick per question, and clicking a laid brick changes that answer.
 
-import { Step } from "@/lib/types";
+import { Screen, Step } from "@/lib/types";
 
 type Brick = { step: Step; label: string; laid: boolean };
 
@@ -11,7 +11,7 @@ export default function BrickWall({
   onPick,
 }: {
   bricks: Brick[];
-  currentStep: Step | "result";
+  currentStep: Screen;
   disabled: boolean;
   onPick: (step: Step) => void;
 }) {

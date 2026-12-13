@@ -165,7 +165,7 @@ def llm_rag(city, description):
 
 
 if __name__ == "__main__":
-    from llm import off_list
+    from evals.llm import off_list
 
     score(most_common, "most common answer")
     score(keyword_search, "keyword search")
