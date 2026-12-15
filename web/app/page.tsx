@@ -38,7 +38,7 @@ export default function Home() {
 
       <footer className="flex flex-wrap justify-between gap-3 py-6 text-sm text-muted">
         <p>Estimates only. Your city can move faster or slower.</p>
-        <p>No account needed. We don&apos;t save your answers.</p>
+        <p>No account needed.</p>
         <p>
           Built by Aryan Lakhani.{" "}
           <a className="underline" href="https://github.com/imAryanL/permit-forecaster">

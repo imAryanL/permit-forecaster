@@ -173,6 +173,8 @@ export function DescribeQuestion({ disabled, onAnswer, onSkip }: Omit<InputProps
       <p className="mt-2 text-sm text-muted">
         An AI reads this to fill in the form. Don&apos;t include names or addresses.
       </p>
+      {/* shows while the AI reads the text, usually 1 to 3 seconds */}
+      {disabled && <p className="mt-2 font-semibold">Hold on a second...</p>}
       <Buttons
         disabled={disabled || text.trim().length < 3}
         skipDisabled={disabled}
