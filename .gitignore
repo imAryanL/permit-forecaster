@@ -26,3 +26,7 @@ node_modules/
 Thumbs.db
 desktop.ini
 !evals/*.csv
+
+# Private notes (kept locally, not published)
+PROJECT_BRIEF.md
+ML_STUDY_GUIDE.md
