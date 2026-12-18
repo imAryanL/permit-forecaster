@@ -12,11 +12,11 @@ const boxes: { name: string; text: string; points?: string[] }[] = [
   },
   {
     name: "What the three dates mean",
-    text: "Similar jobs don't all take the same amount of time, so you get three dates instead of one. If you have a deadline, you can plan around the later ones.",
+    text: "Similar jobs don't all take the same amount of time, so you get three dates instead of one. The later the date, the surer you can be. If you have a deadline, plan around the later ones.",
     points: [
-      "First date: about half are approved by then (50th percentile)",
-      "Second date: about 8 in 10 are approved by then (80th percentile)",
-      "Third date: about 9 in 10 are approved by then (90th percentile)",
+      "Typical: about half of similar jobs were approved by then (50th percentile)",
+      "Safer bet: about 8 in 10 were approved by then (80th percentile)",
+      "Almost certain: about 9 in 10 were approved by then (90th percentile)",
     ],
   },
   {

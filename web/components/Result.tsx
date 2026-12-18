@@ -32,10 +32,26 @@ function CountUp({ days }: { days: number }) {
 export default function Result({ answers, days, onRestart }: { answers: Answers; days: Days; onRestart: () => void }) {
   const start = toDate(answers.applyDate);
 
+  // later dates are safer bets: more of the similar past permits were approved by then
   const rows = [
-    { days: days["50"], note: "About half of jobs like this are approved by then", color: "bg-brick" },
-    { days: days["80"], note: "About 8 in 10 are approved by then", color: "bg-brick-dark" },
-    { days: days["90"], note: "About 9 in 10 are approved by then", color: "bg-ink" },
+    {
+      days: days["50"],
+      label: "Typical",
+      note: "About a 50% chance: half of similar jobs were approved by then.",
+      color: "bg-brick",
+    },
+    {
+      days: days["80"],
+      label: "Safer bet",
+      note: "About an 80% chance: 8 in 10 similar jobs were approved by then.",
+      color: "bg-brick-dark",
+    },
+    {
+      days: days["90"],
+      label: "Almost certain",
+      note: "About a 90% chance. Plan around this one if you have a hard deadline.",
+      color: "bg-ink",
+    },
   ];
 
   // the longest bar is the slow case, and the others are drawn against it
@@ -43,13 +59,17 @@ export default function Result({ answers, days, onRestart }: { answers: Answers;
 
   return (
     <div>
-      <p className="text-lg text-muted">
+      <p className="text-lg font-semibold">
         {answers.applyDate ? `If you apply on ${formatDate(start)}` : "If you apply today"}
+      </p>
+      <p className="mt-1 text-lg text-muted">
+        Permits like yours don&apos;t all take the same time, so here are 3 dates to plan around.
       </p>
 
       <ul className="mt-5 flex flex-col gap-7">
         {rows.map((row) => (
-          <li key={row.note}>
+          <li key={row.label}>
+            <p className="text-sm font-bold tracking-wide text-muted uppercase">{row.label}</p>
             <div className="flex flex-wrap items-baseline justify-between gap-x-4">
               <span className="font-heading text-4xl font-bold sm:text-5xl">
                 {formatDate(addDays(start, row.days))}
