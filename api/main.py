@@ -1,6 +1,7 @@
 # API: the web page calls this to get forecasts and the choices for its questions.
 
 import os
+from contextlib import asynccontextmanager
 
 import joblib
 from fastapi import FastAPI, HTTPException, Query
@@ -8,14 +9,23 @@ from fastapi.middleware.cors import CORSMiddleware
 from ml.forecast import forecast, permit_type_lists
 from pydantic import BaseModel, Field
 from evals.llm import guess
+from evals import rag
 
 # the choices the web page offers (made by ml/choices.py)
 choices = joblib.load("models/choices.joblib")
 # Miami's description pick lists (the other cities have none)
 descriptions = joblib.load("models/descriptions.joblib")
 
+# runs once when the server starts, before it takes any requests:
+# load RAG's 134k notes now, so the first "Describe your job" isn't slow
+@asynccontextmanager
+async def lifespan(app):
+    rag.older_permits = rag.load_notes()
+    yield  # the server runs while it's paused here
+
+
 # the server itself
-app = FastAPI()
+app = FastAPI(lifespan=lifespan)
 
 # lets the website (a different address) call this server from the browser.
 # On the host, ALLOWED_ORIGINS is the live site's address, like https://brickpermit.vercel.app
