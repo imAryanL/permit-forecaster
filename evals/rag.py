@@ -6,13 +6,17 @@
 #   3. similar_permits: find the 5 older permits that share the most words
 #   4. notes_text: turn the 5 permits into lines of text the LLM can read
 # llm.py puts the notes in the prompt, and score.py grades LLM vs LLM + RAG.
+# The live API has no database, so it reads the notes from a file (made by save_notes.py).
 
 import os
 
+import joblib
 import pandas as pd
 import psycopg
 from dotenv import load_dotenv
 import re
+
+notes_file = "models/older_permits.joblib"
 
 
 # Part 1: load the notes
@@ -44,10 +48,21 @@ def get_words(text):
 older_permits = None  # empty until the first call
 
 
+def load_notes():
+    # the saved file if there is one (the live API), otherwise the database
+    if os.path.exists(notes_file):
+        permits = joblib.load(notes_file)
+    else:
+        permits = load_older_permits()
+    # each permit's words, worked out once here instead of on every request
+    permits["words"] = permits["description"].map(get_words)
+    return permits
+
+
 def similar_permits(city, description, how_many=5):
     global older_permits
     if older_permits is None:
-        older_permits = load_older_permits()  # only the first call loads
+        older_permits = load_notes()  # only the first call loads
     permits = older_permits
 
     # only this city's permits
@@ -56,12 +71,8 @@ def similar_permits(city, description, how_many=5):
     user_words = get_words(description)
 
     # for each permit: how many words it shares with the user
-    shared_counts = []
-    for permit_description in city_permits["description"]:
-        permit_words = get_words(permit_description)
-        shared = permit_words & user_words  # & keeps only words in BOTH sets
-        shared_counts.append(len(shared))
-    city_permits["shared"] = shared_counts
+    # (& keeps only words in BOTH sets)
+    city_permits["shared"] = [len(permit_words & user_words) for permit_words in city_permits["words"]]
 
     # most shared first, keep the top ones
     best = city_permits.sort_values("shared", ascending=False).head(how_many)

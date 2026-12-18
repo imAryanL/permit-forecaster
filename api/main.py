@@ -1,5 +1,7 @@
 # API: the web page calls this to get forecasts and the choices for its questions.
 
+import os
+
 import joblib
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
@@ -15,10 +17,14 @@ descriptions = joblib.load("models/descriptions.joblib")
 # the server itself
 app = FastAPI()
 
-# lets the website (a different address, port 3000) call this server from the browser
+# lets the website (a different address) call this server from the browser.
+# On the host, ALLOWED_ORIGINS is the live site's address, like https://brickpermit.vercel.app
+# (several can be given, split by commas). On our own computer it's the local site.
+allowed_origins = os.getenv("ALLOWED_ORIGINS", "http://localhost:3000").split(",")
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
+    allow_origins=[origin.strip() for origin in allowed_origins],
     allow_methods=["GET", "POST"],
     allow_headers=["Content-Type"],  # so the browser can send JSON to /describe
 )

@@ -14,12 +14,15 @@ data/
 *.csv
 *.parquet
 *.joblib
+# except the live models and RAG notes: the hosted API loads these (small, a few MB)
+!models/*.joblib
 
 # Next.js (web/)
 node_modules/
 .next/
 
 # Editor and OS files
+.claude/
 .vscode/
 .idea/
 .DS_Store

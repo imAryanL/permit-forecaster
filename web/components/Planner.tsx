@@ -76,6 +76,36 @@ export default function Planner() {
   const [error, setError] = useState("");
   // a short note above the kind-of-work question when the AI couldn't help, or empty for none
   const [notice, setNotice] = useState("");
+  // true while the free server is still waking up, so the page can say why it's slow
+  const [waking, setWaking] = useState(false);
+
+  // The free host puts the server to sleep after 15 quiet minutes, and waking it takes about a minute.
+  // So wake it as soon as the page opens, and only show a message if it's slow to answer.
+  useEffect(() => {
+    let stopped = false;
+    const slow = setTimeout(() => setWaking(true), 3000);
+
+    async function wakeUp() {
+      // try for about 2 minutes, every 5 seconds, until the server answers with its JSON hello
+      for (let tries = 0; tries < 24 && !stopped; tries++) {
+        try {
+          await getJson("/");
+          break;
+        } catch {
+          await new Promise((resolve) => setTimeout(resolve, 5000));
+        }
+      }
+      clearTimeout(slow);
+      if (!stopped) setWaking(false);
+    }
+
+    wakeUp();
+    // the page closed before the server woke up, so stop trying
+    return () => {
+      stopped = true;
+      clearTimeout(slow);
+    };
+  }, []);
 
   // Move the keyboard focus to each new question, but not when the page first loads.
   const heading = useRef<HTMLHeadingElement>(null);
@@ -300,6 +330,12 @@ export default function Planner() {
   return (
     <div className="mt-8 grid items-start gap-12 lg:grid-cols-[1.35fr_1fr] lg:gap-16">
       <section className="min-w-0">
+        {waking && (
+          <p role="status" className="mb-5 rounded-xs bg-white px-5 py-4 text-muted">
+            Starting up the server. The first visit in a while can take up to a minute.
+          </p>
+        )}
+
         {/* a new key restarts the slide animation */}
         <div key={step} className="animate-slide-in">
           {previousStep && (
