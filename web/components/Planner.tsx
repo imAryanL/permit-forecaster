@@ -227,6 +227,19 @@ export default function Planner() {
     setLoading(false);
   }
 
+  // Runs when the user clicks "Looks right" after the AI's picks.
+  // If every question is already answered, this gets the forecast, so it can fail like any API call.
+  async function confirmGuess() {
+    setLoading(true);
+    setError("");
+    try {
+      await moveOn(answers, done, categories, descriptions);
+    } catch {
+      setError("brickpermit couldn't reach its server. Check your connection and try that again.");
+    }
+    setLoading(false);
+  }
+
   // Goes to an earlier question. Used by the Back button and the bricks.
   function goBack(name: Screen) {
     setDays(null);
@@ -340,7 +353,7 @@ export default function Planner() {
               <p className="mt-4 text-muted">Click any brick below to change it. Anything the AI couldn&apos;t tell comes next.</p>
               <button
                 disabled={loading}
-                onClick={() => moveOn(answers, done, categories, descriptions)}
+                onClick={confirmGuess}
                 className={`${mainButton} mt-6`}
               >
                 Looks right

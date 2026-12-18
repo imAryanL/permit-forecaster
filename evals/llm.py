@@ -43,7 +43,7 @@ Rules:
 - If the description doesn't make the work category clear, set work_category to null.
 - If the permit type shows (no category), set work_category to null.
 - Set cost to the dollar amount if one is given, otherwise null.
-- If the text isn't about building work at all (like a greeting or an unrelated question), set permit_type to an empty string. 
+- If the text isn't about building work at all (like a greeting or an unrelated question), set permit_type to an empty string.
 - If it is about building work but vague, still pick the closest permit type."""
 
     response = client.messages.parse(

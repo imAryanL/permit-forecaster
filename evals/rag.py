@@ -1,14 +1,11 @@
 # RAG for "Describe your job": look up similar past permits, then ask the LLM.
 # Like an open-book exam: the LLM gets notes before it answers.
 #
-# The parts we add to this file, one at a time:
 #   1. load_older_permits: the notes = permits issued BEFORE the test months (no peeking)
-#   2. turn a description into its words
+#   2. get_words: turn a description into its words
 #   3. similar_permits: find the 5 older permits that share the most words
-#   4. look at what it finds for a few examples (the test at the bottom, no new function)
-#   5. notes_text: turn the 5 permits into lines of text the LLM can read
-#   Then, outside this file: paste the notes into the LLM prompt (llm.py)
-#   and grade LLM vs LLM + RAG (score.py). Keep RAG only if the score goes up.
+#   4. notes_text: turn the 5 permits into lines of text the LLM can read
+# llm.py puts the notes in the prompt, and score.py grades LLM vs LLM + RAG.
 
 import os
 
@@ -43,11 +40,10 @@ def get_words(text):
     return set(words)
 
 
-
 # Part 3: find the older permits that share the most words
 older_permits = None  # empty until the first call
 
-# Part 3: find the older permits that share the most words
+
 def similar_permits(city, description, how_many=5):
     global older_permits
     if older_permits is None:
@@ -72,8 +68,7 @@ def similar_permits(city, description, how_many=5):
     return best[["description", "permit_type", "work_category", "shared"]]
 
 
-
-# Part 5: turn the similar permits into text the LLM can read
+# Part 4: turn the similar permits into text the LLM can read
 def notes_text(city, description):
     best = similar_permits(city, description)
 
@@ -84,6 +79,6 @@ def notes_text(city, description):
     return "\n".join(lines)
 
 
-# Part 4: look at what it finds (only runs when this file is run directly)
+# look at what it finds (only runs when this file is run directly)
 if __name__ == "__main__":
     print(notes_text("chicago", "replacing the fence in my backyard"))

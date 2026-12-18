@@ -70,7 +70,7 @@ Why: ArcGIS sends errors back as a normal HTTP 200 response, so checking the sta
 Why: each tool does the job it's best at, and it's easy to explain in one sentence.
 
 **2026-10-27: I type the cleaning, baseline and model myself.**
-Why: this is the part interviewers will ask about, and I need to be able to explain every line.
+Why: this is the core of the project, and I want to be able to explain every line.
 
 ## Cleaning
 

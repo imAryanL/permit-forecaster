@@ -1,4 +1,4 @@
-// This file has the question types: pick a choice, cost, and date.
+// This file has the question types: pick a choice, cost, date, and the "describe your job" text box.
 
 "use client";
 

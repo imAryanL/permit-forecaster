@@ -149,7 +149,6 @@ def llm(city, description):
     return answer.permit_type, answer.work_category
 
 
-
 # Guess 4: the LLM plus notes (evals/rag.py): the 5 most similar older permits go in the prompt.
 def llm_rag(city, description):
     from evals.llm import guess
@@ -160,8 +159,6 @@ def llm_rag(city, description):
         print(f"LLM + RAG error on {city}: {error}")
         return None, None
     return answer.permit_type, answer.work_category
-
-
 
 
 if __name__ == "__main__":
