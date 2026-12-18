@@ -74,6 +74,8 @@ export default function Planner() {
   const [loading, setLoading] = useState(false);
   // the error message to show, or empty for none
   const [error, setError] = useState("");
+  // a short note above the kind-of-work question when the AI couldn't help, or empty for none
+  const [notice, setNotice] = useState("");
 
   // Move the keyboard focus to each new question, but not when the page first loads.
   const heading = useRef<HTMLHeadingElement>(null);
@@ -113,6 +115,7 @@ export default function Planner() {
   async function saveAnswer(name: Step, value: string) {
     setLoading(true);
     setError("");
+    setNotice("");
 
     try {
       // copy the old answers and put the new one in
@@ -149,8 +152,9 @@ export default function Planner() {
       setCategories(newCategories);
       setDescriptions(newDescriptions);
       await moveOn(newAnswers, newDone, newCategories, newDescriptions);
-      // a new city: offer the "describe your job" shortcut before the questions
-      if (name === "city" && value !== answers.city) setStep("describe");
+      // a new city, or the same city with no kind of work picked yet:
+      // offer the "describe your job" shortcut before the questions
+      if (name === "city" && (value !== answers.city || !newAnswers.permitType)) setStep("describe");
     } catch {
       // the API failed, so stay on this question and show a message
       setError("brickpermit couldn't reach its server. Check your connection and try that again.");
@@ -169,6 +173,7 @@ export default function Planner() {
     setDone(done.filter((s) => !guessable.includes(s)));
     setCategories([]);
     setDescriptions([]);
+    setNotice("");
     setStep("permitType");
   }
 
@@ -184,6 +189,7 @@ export default function Planner() {
       if (!guess.permit_type) {
         // the AI couldn't tell the kind of work, so ask the normal questions
         askQuestions();
+        setNotice("The AI couldn't tell the kind of work from that, so pick it below.");
       } else {
         // load the choices for that kind of work, same as picking it by hand
         const params = new URLSearchParams({ city: answers.city, permit_type: guess.permit_type });
@@ -215,6 +221,7 @@ export default function Planner() {
     } catch {
       // the AI or server had trouble. Typing is only a shortcut, so just ask the questions
       askQuestions();
+      setNotice("The AI isn't available right now, so pick it below.");
     }
 
     setLoading(false);
@@ -240,8 +247,8 @@ export default function Planner() {
   // the heading of each question
   const titles = {
     city: "Where is the job?",
-    describe: "Tell us about the job",
-    confirm: "Here's what we understood",
+    describe: "Describe the job",
+    confirm: "Here's what the AI picked",
     permitType: `What are you doing in ${cityName(answers.city)}?`,
     category: categoryQuestions[answers.city],
     cost: "About how much will it cost?",
@@ -330,7 +337,7 @@ export default function Planner() {
                   </li>
                 )}
               </ul>
-              <p className="mt-4 text-muted">Click any brick below to change it. We&apos;ll ask anything we couldn&apos;t tell.</p>
+              <p className="mt-4 text-muted">Click any brick below to change it. Anything the AI couldn&apos;t tell comes next.</p>
               <button
                 disabled={loading}
                 onClick={() => moveOn(answers, done, categories, descriptions)}
@@ -342,12 +349,15 @@ export default function Planner() {
           )}
 
           {step === "permitType" && (
-            <ChoiceQuestion
-              choices={permitTypes.map((type) => ({ value: type, label: cleanLabel(type) }))}
-              saved={answers.permitType}
-              disabled={loading}
-              onAnswer={(value) => saveAnswer("permitType", value)}
-            />
+            <>
+              {notice && <p className="mb-5 text-muted">{notice}</p>}
+              <ChoiceQuestion
+                choices={permitTypes.map((type) => ({ value: type, label: cleanLabel(type) }))}
+                saved={answers.permitType}
+                disabled={loading}
+                onAnswer={(value) => saveAnswer("permitType", value)}
+              />
+            </>
           )}
 
           {step === "category" && (
