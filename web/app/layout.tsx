@@ -1,5 +1,6 @@
 // This file wraps every page: it sets the fonts, the tab title, and the description.
 
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
 import { Barlow, Barlow_Condensed, Courier_Prime, Zilla_Slab } from "next/font/google";
 import "./globals.css";
@@ -40,7 +41,11 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${barlow.variable} ${barlowCondensed.variable} ${courierPrime.variable} ${zillaSlab.variable} antialiased`}>
-      <body className="font-sans">{children}</body>
+      <body className="font-sans">
+        {children}
+        {/* free Vercel Web Analytics: counts visits and pages, no cookies, no personal data */}
+        <Analytics />
+      </body>
     </html>
   );
 }
