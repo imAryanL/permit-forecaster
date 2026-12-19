@@ -3,13 +3,11 @@
 "use client";
 
 import { useState } from "react";
+import { mainButton } from "@/components/buttons";
 import { money } from "@/lib/labels";
 
 const block =
   "cursor-pointer rounded-xs border-b-4 border-mortar-dark bg-white font-semibold transition hover:border-brick active:translate-y-1 active:border-b-0 disabled:opacity-60";
-
-export const mainButton =
-  "cursor-pointer rounded-xs border-b-4 border-brick-dark bg-brick px-7 py-3.5 text-lg font-bold text-white transition hover:brightness-110 active:translate-y-1 active:border-b-0 disabled:opacity-60";
 
 const skipButton = "cursor-pointer px-3 py-3 font-semibold text-muted underline disabled:opacity-60";
 

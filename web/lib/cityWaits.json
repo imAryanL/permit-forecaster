@@ -1,0 +1,323 @@
+{
+  "austin": {
+    "types": [
+      {
+        "type": "Electrical Permit",
+        "permits": 16342,
+        "50": 15,
+        "80": 132,
+        "90": 240
+      },
+      {
+        "type": "Plumbing Permit",
+        "permits": 14841,
+        "50": 21,
+        "80": 167,
+        "90": 317
+      },
+      {
+        "type": "Building Permit",
+        "permits": 12189,
+        "50": 37,
+        "80": 121,
+        "90": 263
+      },
+      {
+        "type": "Mechanical Permit",
+        "permits": 10842,
+        "50": 15,
+        "80": 183,
+        "90": 332
+      },
+      {
+        "type": "Driveway / Sidewalks",
+        "permits": 1135,
+        "50": 146,
+        "80": 420,
+        "90": 607
+      }
+    ],
+    "all": {
+      "permits": 55349,
+      "50": 25,
+      "80": 154,
+      "90": 299
+    },
+    "lastDay": "2026-10-26"
+  },
+  "chicago": {
+    "types": [
+      {
+        "type": "PERMIT - EXPRESS PERMIT PROGRAM",
+        "permits": 20456,
+        "50": 3,
+        "80": 13,
+        "90": 21
+      },
+      {
+        "type": "PERMIT - RENOVATION/ALTERATION",
+        "permits": 5347,
+        "50": 59,
+        "80": 143,
+        "90": 211
+      },
+      {
+        "type": "PERMIT - SIGNS",
+        "permits": 2035,
+        "50": 38,
+        "80": 89,
+        "90": 141
+      },
+      {
+        "type": "PERMIT - NEW CONSTRUCTION",
+        "permits": 1550,
+        "50": 56,
+        "80": 138,
+        "90": 211
+      },
+      {
+        "type": "PERMIT - ELEVATOR EQUIPMENT",
+        "permits": 1119,
+        "50": 0,
+        "80": 5,
+        "90": 7
+      },
+      {
+        "type": "PERMIT - WRECKING/DEMOLITION",
+        "permits": 669,
+        "50": 46,
+        "80": 84,
+        "90": 117
+      }
+    ],
+    "all": {
+      "permits": 31176,
+      "50": 6,
+      "80": 43,
+      "90": 91
+    },
+    "lastDay": "2026-10-26"
+  },
+  "miami": {
+    "types": [
+      {
+        "type": "REMODELING/REPAIRS",
+        "permits": 10613,
+        "50": 86,
+        "80": 244,
+        "90": 418
+      },
+      {
+        "type": "NEW CONSTRUCTION",
+        "permits": 8418,
+        "50": 70,
+        "80": 319,
+        "90": 556
+      },
+      {
+        "type": "BUILDING ROOFING",
+        "permits": 2209,
+        "50": 14,
+        "80": 38,
+        "90": 63
+      },
+      {
+        "type": "ADDITION AND REMODELING",
+        "permits": 1870,
+        "50": 159,
+        "80": 450,
+        "90": 735
+      },
+      {
+        "type": "MECHANICAL",
+        "permits": 1412,
+        "50": 0,
+        "80": 13,
+        "90": 59
+      },
+      {
+        "type": "ELECTRICAL",
+        "permits": 1200,
+        "50": 29,
+        "80": 82,
+        "90": 142
+      },
+      {
+        "type": "DEMOLITION",
+        "permits": 1123,
+        "50": 166,
+        "80": 342,
+        "90": 551
+      },
+      {
+        "type": "PLUMBING",
+        "permits": 896,
+        "50": 0,
+        "80": 7,
+        "90": 44
+      },
+      {
+        "type": "SIGN",
+        "permits": 671,
+        "50": 144,
+        "80": 282,
+        "90": 373
+      },
+      {
+        "type": "ELEVATOR",
+        "permits": 489,
+        "50": 27,
+        "80": 54,
+        "90": 93
+      },
+      {
+        "type": "FIRE",
+        "permits": 330,
+        "50": 55,
+        "80": 126,
+        "90": 208
+      },
+      {
+        "type": "SPECIAL EVENTS",
+        "permits": 288,
+        "50": 21,
+        "80": 36,
+        "90": 52
+      },
+      {
+        "type": "PHASED PERMIT",
+        "permits": 128,
+        "50": 40,
+        "80": 81,
+        "90": 121
+      },
+      {
+        "type": "TREE PERMIT",
+        "permits": 116,
+        "50": 150,
+        "80": 305,
+        "90": 410
+      }
+    ],
+    "all": {
+      "permits": 29806,
+      "50": 60,
+      "80": 235,
+      "90": 418
+    },
+    "lastDay": "2026-10-26"
+  },
+  "orlando": {
+    "types": [
+      {
+        "type": "Building Permit",
+        "permits": 9349,
+        "50": 17,
+        "80": 63,
+        "90": 110
+      },
+      {
+        "type": "Electrical",
+        "permits": 6274,
+        "50": 1,
+        "80": 14,
+        "90": 34
+      },
+      {
+        "type": "Mechanical Permit",
+        "permits": 3973,
+        "50": 1,
+        "80": 5,
+        "90": 11
+      },
+      {
+        "type": "Plumbing",
+        "permits": 3456,
+        "50": 0,
+        "80": 3,
+        "90": 11
+      },
+      {
+        "type": "Engineering",
+        "permits": 2618,
+        "50": 5,
+        "80": 41,
+        "90": 91
+      },
+      {
+        "type": "Fire Permit",
+        "permits": 1725,
+        "50": 21,
+        "80": 41,
+        "90": 62
+      },
+      {
+        "type": "GAS",
+        "permits": 455,
+        "50": 1,
+        "80": 5,
+        "90": 19
+      },
+      {
+        "type": "Demolition Permit",
+        "permits": 238,
+        "50": 28,
+        "80": 52,
+        "90": 89
+      },
+      {
+        "type": "FloodPlain",
+        "permits": 207,
+        "50": 135,
+        "80": 199,
+        "90": 238
+      }
+    ],
+    "all": {
+      "permits": 28295,
+      "50": 3,
+      "80": 33,
+      "90": 69
+    },
+    "lastDay": "2026-10-21"
+  },
+  "san_francisco": {
+    "types": [
+      {
+        "type": "otc alterations permit",
+        "permits": 17804,
+        "50": 0,
+        "80": 20,
+        "90": 54
+      },
+      {
+        "type": "additions alterations or repairs",
+        "permits": 916,
+        "50": 174,
+        "80": 345,
+        "90": 570
+      },
+      {
+        "type": "sign - erect",
+        "permits": 297,
+        "50": 18,
+        "80": 118,
+        "90": 263
+      },
+      {
+        "type": "demolitions",
+        "permits": 60,
+        "50": 72,
+        "80": 281,
+        "90": 836
+      }
+    ],
+    "all": {
+      "permits": 19143,
+      "50": 1,
+      "80": 30,
+      "90": 98
+    },
+    "lastDay": "2026-10-26"
+  }
+}

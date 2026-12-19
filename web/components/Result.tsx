@@ -3,7 +3,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { mainButton } from "@/components/Questions";
+import { mainButton } from "@/components/buttons";
 import { addDays, checkDeadline, daysText, formatDate, toDate } from "@/lib/dates";
 import { Answers, Days } from "@/lib/types";
 

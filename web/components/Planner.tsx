@@ -4,8 +4,9 @@
 
 import { useEffect, useRef, useState } from "react";
 import BrickWall from "@/components/BrickWall";
+import { mainButton } from "@/components/buttons";
 import Permit from "@/components/Permit";
-import { ChoiceQuestion, CostQuestion, DateQuestion, DescribeQuestion, mainButton } from "@/components/Questions";
+import { ChoiceQuestion, CostQuestion, DateQuestion, DescribeQuestion } from "@/components/Questions";
 import Result from "@/components/Result";
 import { formatDate, toDate, todayText } from "@/lib/dates";
 import { categoryQuestions, cities, cityName, cleanLabel, descriptionLabel, money } from "@/lib/labels";

@@ -3,6 +3,7 @@
 import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
 import { Barlow, Barlow_Condensed, Courier_Prime, Zilla_Slab } from "next/font/google";
+import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
 // normal text
@@ -34,8 +35,14 @@ const zillaSlab = Zilla_Slab({
 });
 
 export const metadata: Metadata = {
-  title: "brickpermit",
-  description: "See how long your building permit will take to be approved.",
+  metadataBase: new URL(siteUrl),
+  // the home page uses default, and the city pages fill in %s
+  title: {
+    default: "How long does a building permit take? | brickpermit",
+    template: "%s | brickpermit",
+  },
+  description:
+    "Free building permit wait estimates for Miami, Orlando, Chicago, San Francisco and Austin, based on 654,574 real permits.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
