@@ -6,7 +6,7 @@
 
 <p align="center"><em>See how long your building permit will take to be approved.</em></p>
 
-<p align="center"><strong>Live:</strong> coming soon</p>
+<p align="center"><strong>Live:</strong> <a href="https://brickpermit.vercel.app">brickpermit.vercel.app</a></p>
 
 brickpermit forecasts how many days a building permit will take to get approved in Austin, Chicago, Miami, Orlando and San Francisco. You pick a city, the type of work and its cost, or just describe the job in your own words, and it gives a typical, slower and slow wait with the dates. It's trained on about 654,000 real permits from each city's public records, so homeowners and contractors can plan around the wait instead of guessing.
 
@@ -45,6 +45,7 @@ Every number is in [RESULTS.md](RESULTS.md), and the reason behind every choice 
 | AI testing | Custom evals: 200+ test questions, an answer key and a grader |
 | Frontend | Next.js 16, React 19, TypeScript, Tailwind CSS 4 |
 | Testing | pytest, GitHub Actions CI |
+| Hosting | Vercel (website), Render (API) |
 
 ## Run it locally
 
